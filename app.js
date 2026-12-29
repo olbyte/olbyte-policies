@@ -1,16 +1,20 @@
 const UI_STRINGS = {
   en: {
-    brandSub: 'Policies',
+    brandSub: 'Privacy & Terms',
     overview: 'Overview',
-    coreGroup: 'Core Policies',
-    productGroup: 'Product Addenda',
-    navTerms: 'Terms',
-    navPrivacy: 'Privacy',
-    navCookies: 'Cookies',
-    heroEyebrow: 'Centralized legal hub',
-    heroTitle: 'Olbyte™ Policies',
+    tabPrivacy: 'Privacy Policy',
+    tabTerms: 'Terms of Service',
+    tabCookies: 'Cookies',
+    tabProducts: 'Product Terms',
+    coreGroup: 'Olbyte Core Policies',
+    productGroupHeading: 'Product-Specific Terms & Policies',
+    productGroupSub:
+      'Additional terms and privacy details grouped by product. These apply alongside Olbyte’s core policies.',
+    heroTitle: 'When you use Olbyte services, you trust us with your data.',
     heroLead:
-      'One source of truth for Terms of Service, Privacy Policy, Cookie Policy, and product-specific addenda — served consistently across our websites and mobile apps.',
+      'We keep our Privacy Policy, Terms of Service, and product-specific policies centralized in one clear place — available in English, Hindi, and Bengali across web and mobile.',
+    coreSectionTitle: 'Core Policies',
+    coreSectionSub: 'These documents apply across all Olbyte™ websites, mobile apps, and services.',
     allProducts: 'All Olbyte products',
     effective: 'Effective',
     whatChanged: 'What changed',
@@ -18,7 +22,8 @@ const UI_STRINGS = {
     printPdf: 'Print / Save PDF',
     viewJson: 'Raw JSON',
     appliesWith: 'Applies alongside',
-    openPolicy: 'Read policy',
+    readMore: 'Read',
+    productMetaSub: 'Product-specific additional terms & privacy policies',
     contactTitle: 'Questions about this policy?',
     contactDesc: 'Contact our team for privacy, deletion, or legal inquiries.',
     errorLoad: 'Unable to load this policy right now. Please try again later.',
@@ -31,22 +36,26 @@ const UI_STRINGS = {
       'core/terms': 'Terms of Service',
       'core/privacy': 'Privacy Policy',
       'core/cookies': 'Cookie Policy',
-      'products/rateli/terms': 'Rateli Terms',
-      'products/rateli/privacy': 'Rateli Privacy',
+      'products/rateli/terms': 'Additional Terms',
+      'products/rateli/privacy': 'Privacy Addendum',
     },
   },
   hi: {
-    brandSub: 'नीतियाँ',
+    brandSub: 'गोपनीयता और शर्तें',
     overview: 'अवलोकन',
-    coreGroup: 'मुख्य नीतियाँ',
-    productGroup: 'प्रोडक्ट परिशिष्ट',
-    navTerms: 'शर्तें',
-    navPrivacy: 'गोपनीयता',
-    navCookies: 'कुकीज़',
-    heroEyebrow: 'केंद्रीकृत कानूनी केंद्र',
-    heroTitle: 'Olbyte™ नीतियाँ',
+    tabPrivacy: 'गोपनीयता नीति',
+    tabTerms: 'सेवा की शर्तें',
+    tabCookies: 'कुकीज़',
+    tabProducts: 'प्रोडक्ट शर्तें',
+    coreGroup: 'Olbyte मुख्य नीतियाँ',
+    productGroupHeading: 'प्रोडक्ट-विशेष शर्तें और नीतियाँ',
+    productGroupSub:
+      'प्रोडक्ट के नाम के अनुसार समूहीकृत अतिरिक्त शर्तें और गोपनीयता जानकारी। ये मुख्य नीतियों के साथ लागू होती हैं।',
+    heroTitle: 'जब आप Olbyte सेवाओं का उपयोग करते हैं, तो आप हम पर भरोसा करते हैं।',
     heroLead:
-      'सेवा की शर्तों, गोपनीयता नीति, कुकी नीति और प्रोडक्ट-विशेष परिशिष्टों का एक ही स्रोत — हमारी वेबसाइटों और मोबाइल ऐप्स के लिए।',
+      'हमारी गोपनीयता नीति, सेवा की शर्तें और प्रोडक्ट-विशेष नीतियाँ एक ही स्थान पर स्पष्ट रूप से उपलब्ध हैं — अंग्रेजी, हिन्दी और बांग्ला में।',
+    coreSectionTitle: 'मुख्य नीतियाँ',
+    coreSectionSub: 'ये दस्तावेज़ सभी Olbyte™ वेबसाइटों, मोबाइल ऐप्स और सेवाओं पर लागू होते हैं।',
     allProducts: 'सभी Olbyte प्रोडक्ट्स',
     effective: 'प्रभावी तिथि',
     whatChanged: 'क्या बदला',
@@ -54,7 +63,8 @@ const UI_STRINGS = {
     printPdf: 'प्रिंट / PDF सेव करें',
     viewJson: 'Raw JSON',
     appliesWith: 'इसके साथ लागू',
-    openPolicy: 'नीति पढ़ें',
+    readMore: 'पढ़ें',
+    productMetaSub: 'प्रोडक्ट-विशेष अतिरिक्त शर्तें और गोपनीयता नीतियाँ',
     contactTitle: 'इस नीति के बारे में कोई सवाल?',
     contactDesc: 'गोपनीयता, डेटा हटाने या कानूनी जानकारी के लिए संपर्क करें।',
     errorLoad: 'यह नीति अभी लोड नहीं हो सकी। कृपया बाद में पुनः प्रयास करें।',
@@ -67,22 +77,26 @@ const UI_STRINGS = {
       'core/terms': 'सेवा की शर्तें',
       'core/privacy': 'गोपनीयता नीति',
       'core/cookies': 'कुकी नीति',
-      'products/rateli/terms': 'Rateli शर्तें',
-      'products/rateli/privacy': 'Rateli गोपनीयता',
+      'products/rateli/terms': 'अतिरिक्त शर्तें',
+      'products/rateli/privacy': 'गोपनीयता परिशिष्ट',
     },
   },
   bn: {
-    brandSub: 'নীতিমালা',
+    brandSub: 'গোপনীয়তা ও শর্তাবলি',
     overview: 'সংক্ষিপ্তসার',
-    coreGroup: 'মূল নীতিমালা',
-    productGroup: 'প্রোডাক্ট সংযোজনী',
-    navTerms: 'শর্তাবলি',
-    navPrivacy: 'গোপনীয়তা',
-    navCookies: 'কুকিজ',
-    heroEyebrow: 'কেন্দ্রীয় আইনি কেন্দ্র',
-    heroTitle: 'Olbyte™ নীতিমালা',
+    tabPrivacy: 'গোপনীয়তা নীতি',
+    tabTerms: 'ব্যবহারের শর্তাবলি',
+    tabCookies: 'কুকিজ',
+    tabProducts: 'প্রোডাক্ট শর্তাবলি',
+    coreGroup: 'Olbyte মূল নীতিমালা',
+    productGroupHeading: 'প্রোডাক্ট-নির্দিষ্ট শর্তাবলি ও নীতিমালা',
+    productGroupSub:
+      'প্রোডাক্টের নাম অনুযায়ী সাজানো অতিরিক্ত শর্তাবলি ও গোপনীয়তা তথ্য। এগুলো মূল নীতিমালার পাশাপাশি প্রযোজ্য।',
+    heroTitle: 'Olbyte পরিষেবা ব্যবহারের সময় আপনি আমাদের ওপর ভরসা করেন।',
     heroLead:
-      'ব্যবহারের শর্তাবলি, গোপনীয়তা নীতি, কুকি নীতি ও প্রোডাক্ট-নির্দিষ্ট সংযোজনীর একটি নির্ভরযোগ্য উৎস — ওয়েবসাইট ও মোবাইল অ্যাপের জন্য।',
+      'আমাদের গোপনীয়তা নীতি, ব্যবহারের শর্তাবলি এবং প্রোডাক্ট-নির্দিষ্ট নীতিমালা এক জায়গায় পরিষ্কারভাবে রাখা হয়েছে — ইংরেজি, হিন্দি ও বাংলায়।',
+    coreSectionTitle: 'মূল নীতিমালা',
+    coreSectionSub: 'এই নথিগুলো সকল Olbyte™ ওয়েবসাইট, মোবাইল অ্যাপ ও পরিষেবাতে প্রযোজ্য।',
     allProducts: 'সকল Olbyte প্রোডাক্ট',
     effective: 'কার্যকর তারিখ',
     whatChanged: 'কী পরিবর্তন হয়েছে',
@@ -90,7 +104,8 @@ const UI_STRINGS = {
     printPdf: 'প্রিন্ট / PDF সেভ করুন',
     viewJson: 'Raw JSON',
     appliesWith: 'এর পাশাপাশি প্রযোজ্য',
-    openPolicy: 'নীতি পড়ুন',
+    readMore: 'পড়ুন',
+    productMetaSub: 'প্রোডাক্ট-নির্দিষ্ট অতিরিক্ত শর্তাবলি ও গোপনীয়তা নীতি',
     contactTitle: 'এই নীতি নিয়ে কোনো প্রশ্ন?',
     contactDesc: 'গোপনীয়তা, ডেটা মুছে ফেলা বা আইনি প্রশ্নে যোগাযোগ করুন।',
     errorLoad: 'এই মুহূর্তে নীতিটি লোড করা যাচ্ছে না। পরে আবার চেষ্টা করুন।',
@@ -103,10 +118,14 @@ const UI_STRINGS = {
       'core/terms': 'ব্যবহারের শর্তাবলি',
       'core/privacy': 'গোপনীয়তা নীতি',
       'core/cookies': 'কুকি নীতি',
-      'products/rateli/terms': 'Rateli শর্তাবলি',
-      'products/rateli/privacy': 'Rateli গোপনীয়তা',
+      'products/rateli/terms': 'অতিরিক্ত শর্তাবলি',
+      'products/rateli/privacy': 'গোপনীয়তা সংযোজনী',
     },
   },
+}
+
+const PRODUCT_DISPLAY_NAMES = {
+  rateli: 'Rateli',
 }
 
 const LOCALE_KEY = 'olbyte_policies_lang'
@@ -117,7 +136,6 @@ let currentLang = detectInitialLang()
 
 const viewRoot = document.getElementById('viewRoot')
 const sidebarGroups = document.getElementById('sidebarGroups')
-const navHomeLink = document.getElementById('navHomeLink')
 const sidebarNav = document.getElementById('sidebarNav')
 const navBackdrop = document.getElementById('navBackdrop')
 const menuToggle = document.getElementById('menuToggle')
@@ -161,13 +179,32 @@ function parseRoute() {
   return cleaned || null
 }
 
-function docLabel(docId) {
-  return ui().docLabels[docId] || docId
+function productName(slug) {
+  return PRODUCT_DISPLAY_NAMES[slug] || slug.charAt(0).toUpperCase() + slug.slice(1)
 }
 
-function formatScope(meta) {
-  if (meta.appliesTo?.includes('all')) return ui().allProducts
-  return (meta.appliesTo || []).map((p) => p.charAt(0).toUpperCase() + p.slice(1)).join(', ')
+function docLabel(docId) {
+  if (ui().docLabels[docId]) return ui().docLabels[docId]
+  const parts = docId.split('/')
+  const last = parts[parts.length - 1]
+  return last.charAt(0).toUpperCase() + last.slice(1)
+}
+
+/**
+ * Group all product-scoped documents dynamically by product name.
+ * Returns Map<productSlug, Array<[docId, meta]>>
+ */
+function groupByProduct() {
+  const groups = new Map()
+  for (const [docId, meta] of Object.entries(manifest.documents)) {
+    if (meta.scope !== 'product') continue
+    const products = meta.appliesTo?.length ? meta.appliesTo : ['other']
+    for (const slug of products) {
+      if (!groups.has(slug)) groups.set(slug, [])
+      groups.get(slug).push([docId, meta])
+    }
+  }
+  return groups
 }
 
 function setMenuOpen(open) {
@@ -194,89 +231,189 @@ function applyStaticStrings() {
   }
 }
 
-function renderSidebar(activeDocId) {
-  navHomeLink.classList.toggle('is-active', !activeDocId)
+function updateHeaderTabs(route) {
+  document.querySelectorAll('.header-tab').forEach((tab) => {
+    const target = tab.getAttribute('data-tab')
+    let active = false
+    if (!route && target === '') active = true
+    else if (route === target) active = true
+    else if (route && route.startsWith('products') && target === 'products') active = true
+    tab.classList.toggle('is-active', active)
+    if (active) tab.setAttribute('aria-current', 'page')
+    else tab.removeAttribute('aria-current')
+  })
+}
+
+function renderSidebar(activeRoute) {
   sidebarGroups.innerHTML = ''
 
-  const coreEntries = []
-  const productEntries = []
-  for (const [docId, meta] of Object.entries(manifest.documents)) {
-    if (meta.scope === 'core') coreEntries.push([docId, meta])
-    else productEntries.push([docId, meta])
-  }
-
-  const buildGroup = (label, entries) => {
-    if (!entries.length) return null
-    const list = el(
-      'ul',
-      { className: 'nav-group__list' },
-      entries.map(([docId, meta]) =>
-        el('li', {}, [
-          el(
-            'a',
-            {
-              href: `#/${docId}`,
-              className: `nav-link${activeDocId === docId ? ' is-active' : ''}`,
-            },
-            [
-              el('span', { text: docLabel(docId) }),
-              el('span', { className: 'nav-version', text: `v${meta.version}` }),
-            ],
+  // Core group
+  const coreEntries = Object.entries(manifest.documents).filter(([, m]) => m.scope === 'core')
+  if (coreEntries.length) {
+    sidebarGroups.appendChild(
+      el('div', { className: 'nav-group' }, [
+        el('p', { className: 'nav-group__label', text: ui().coreGroup }),
+        el(
+          'ul',
+          { className: 'nav-group__list' },
+          coreEntries.map(([docId, meta]) =>
+            el('li', {}, [
+              el(
+                'a',
+                {
+                  href: `#/${docId}`,
+                  className: `nav-link${activeRoute === docId ? ' is-active' : ''}`,
+                },
+                [
+                  el('span', { text: docLabel(docId) }),
+                  el('span', { className: 'nav-version', text: `v${meta.version}` }),
+                ],
+              ),
+            ]),
           ),
-        ]),
-      ),
+        ),
+      ]),
     )
-    return el('div', { className: 'nav-group' }, [
-      el('p', { className: 'nav-group__label', text: label }),
-      list,
-    ])
   }
 
-  const coreGroup = buildGroup(ui().coreGroup, coreEntries)
-  const productGroup = buildGroup(ui().productGroup, productEntries)
-  if (coreGroup) sidebarGroups.appendChild(coreGroup)
-  if (productGroup) sidebarGroups.appendChild(productGroup)
+  // Product-grouped sections (one section per product name!)
+  const productGroups = groupByProduct()
+  if (productGroups.size) {
+    const wrapper = el('div', { className: 'nav-group' }, [
+      el('p', { className: 'nav-group__label', text: ui().tabProducts }),
+    ])
+
+    for (const [slug, entries] of productGroups.entries()) {
+      const displayName = productName(slug)
+      wrapper.appendChild(
+        el('div', { className: 'nav-group__product' }, [
+          el('span', { className: 'nav-group__dot', 'aria-hidden': 'true', text: displayName[0].toLowerCase() }),
+          el('span', { text: displayName }),
+        ]),
+      )
+      wrapper.appendChild(
+        el(
+          'ul',
+          { className: 'nav-group__list nav-group__list--indented' },
+          entries.map(([docId, meta]) =>
+            el('li', {}, [
+              el(
+                'a',
+                {
+                  href: `#/${docId}`,
+                  className: `nav-link${activeRoute === docId ? ' is-active' : ''}`,
+                },
+                [
+                  el('span', { text: docLabel(docId) }),
+                  el('span', { className: 'nav-version', text: `v${meta.version}` }),
+                ],
+              ),
+            ]),
+          ),
+        ),
+      )
+    }
+
+    sidebarGroups.appendChild(wrapper)
+  }
+}
+
+function buildProductGroupCards() {
+  const strings = ui()
+  const productGroups = groupByProduct()
+  const nodes = []
+
+  for (const [slug, entries] of productGroups.entries()) {
+    const displayName = productName(slug)
+    const rows = entries.map(([docId, meta]) =>
+      el('li', {}, [
+        el('a', { href: `#/${docId}`, className: 'product-row' }, [
+          el('div', { className: 'product-row__main' }, [
+            el('h4', { className: 'product-row__title', text: `${displayName} — ${docLabel(docId)}` }),
+            el('p', { className: 'product-row__summary', text: meta.summary }),
+          ]),
+          el('div', { className: 'product-row__meta' }, [
+            el('span', { className: 'badge badge--neutral mono', text: `v${meta.version}` }),
+            el('span', { text: `${strings.readMore} →` }),
+          ]),
+        ]),
+      ]),
+    )
+
+    nodes.push(
+      el('section', { className: 'product-group' }, [
+        el('div', { className: 'product-group__head' }, [
+          el('div', { className: 'product-group__identity' }, [
+            el('span', {
+              className: 'product-group__icon',
+              'aria-hidden': 'true',
+              text: displayName[0].toLowerCase(),
+            }),
+            el('div', {}, [
+              el('h3', { className: 'product-group__name', text: displayName }),
+              el('p', { className: 'product-group__sub', text: strings.productMetaSub }),
+            ]),
+          ]),
+          el('span', {
+            className: 'badge badge--amber',
+            text: `${entries.length} ${entries.length === 1 ? 'document' : 'documents'}`,
+          }),
+        ]),
+        el('ul', { className: 'product-group__list' }, rows),
+      ]),
+    )
+  }
+
+  return nodes
 }
 
 function renderOverview() {
   const strings = ui()
-  document.title = `${strings.heroTitle} — ${strings.brandSub}`
+  document.title = `${manifest.organization.name} ${strings.brandSub}`
 
-  const makeCard = ([docId, meta]) =>
-    el('a', { href: `#/${docId}`, className: 'policy-card' }, [
-      el('div', { className: 'policy-card__top' }, [
-        el('h3', { className: 'policy-card__title', text: docLabel(docId) }),
-        el('span', {
-          className: `badge ${meta.scope === 'core' ? 'badge--neutral' : 'badge--amber'}`,
-          text: formatScope(meta),
-        }),
+  const coreEntries = Object.entries(manifest.documents).filter(([, m]) => m.scope === 'core')
+  const coreCards = coreEntries.map(([docId, meta]) =>
+    el('a', { href: `#/${docId}`, className: 'core-card' }, [
+      el('h3', { className: 'core-card__title', text: docLabel(docId) }),
+      el('p', { className: 'core-card__desc', text: meta.summary }),
+      el('div', { className: 'core-card__foot' }, [
+        el('span', { className: 'mono badge badge--neutral', text: `v${meta.version}` }),
+        el('span', { text: `${strings.readMore} →` }),
       ]),
-      el('p', { className: 'policy-card__desc', text: meta.summary }),
-      el('div', { className: 'policy-card__meta' }, [
-        el('span', { className: 'mono', text: `v${meta.version} · ${meta.effectiveDate}` }),
-        el('span', { text: `${strings.openPolicy} →` }),
-      ]),
-    ])
-
-  const entries = Object.entries(manifest.documents)
-  const coreCards = entries.filter(([, m]) => m.scope === 'core').map(makeCard)
-  const productCards = entries.filter(([, m]) => m.scope !== 'core').map(makeCard)
+    ]),
+  )
 
   viewRoot.innerHTML = ''
   viewRoot.appendChild(
-    el('section', {}, [
-      el('p', { className: 'eyebrow', text: strings.heroEyebrow }),
-      el('h1', { className: 'page-title', text: strings.heroTitle }),
-      el('p', { className: 'page-lead', text: strings.heroLead }),
+    el('header', { className: 'hero' }, [
+      el('h1', { className: 'hero__title', text: strings.heroTitle }),
+      el('p', { className: 'hero__lead', text: strings.heroLead }),
     ]),
   )
-  viewRoot.appendChild(el('h2', { className: 'section-label', text: strings.coreGroup }))
-  viewRoot.appendChild(el('div', { className: 'card-grid' }, coreCards))
 
-  if (productCards.length) {
-    viewRoot.appendChild(el('h2', { className: 'section-label', text: strings.productGroup }))
-    viewRoot.appendChild(el('div', { className: 'card-grid' }, productCards))
+  viewRoot.appendChild(el('h2', { className: 'section-heading', text: strings.coreSectionTitle }))
+  viewRoot.appendChild(el('p', { className: 'section-sub', text: strings.coreSectionSub }))
+  viewRoot.appendChild(el('div', { className: 'core-grid' }, coreCards))
+
+  viewRoot.appendChild(el('h2', { className: 'section-heading', text: strings.productGroupHeading }))
+  viewRoot.appendChild(el('p', { className: 'section-sub', text: strings.productGroupSub }))
+  for (const groupNode of buildProductGroupCards()) {
+    viewRoot.appendChild(groupNode)
   }
+}
+
+function renderProductsDirectory() {
+  const strings = ui()
+  document.title = `${strings.tabProducts} — ${manifest.organization.name} ${strings.brandSub}`
+
+  viewRoot.innerHTML = ''
+  viewRoot.appendChild(
+    el('header', { className: 'hero' }, [
+      el('h1', { className: 'hero__title', text: strings.productGroupHeading }),
+      el('p', { className: 'hero__lead', text: strings.productGroupSub }),
+    ]),
+  )
+  viewRoot.appendChild(el('div', { style: 'margin-top: 2rem;' }, buildProductGroupCards()))
 }
 
 async function fetchPolicyDoc(docId, meta) {
@@ -298,8 +435,8 @@ async function renderPolicy(docId) {
     viewRoot.innerHTML = ''
     viewRoot.appendChild(
       el('div', { className: 'error-state' }, [
-        el('h1', { className: 'page-title', text: strings.notFoundTitle }),
-        el('p', { className: 'page-lead', text: strings.notFoundDesc }),
+        el('h1', { className: 'doc-title', text: strings.notFoundTitle }),
+        el('p', { className: 'doc-subtitle', text: strings.notFoundDesc }),
         el('div', { className: 'doc-actions' }, [
           el('a', { href: '#/', className: 'btn', text: `← ${strings.backHome}` }),
         ]),
@@ -314,12 +451,16 @@ async function renderPolicy(docId) {
     const { doc, path } = await fetchPolicyDoc(docId, meta)
     document.title = `${doc.title} — ${manifest.organization.name} ${strings.brandSub}`
 
+    const scopeLabel = meta.appliesTo?.includes('all')
+      ? strings.allProducts
+      : (meta.appliesTo || []).map(productName).join(', ')
+
     const badges = [
       el('span', { className: 'badge badge--neutral mono', text: `v${doc.version}` }),
       el('span', { className: 'badge badge--neutral', text: `${strings.effective}: ${doc.effectiveDate}` }),
       el('span', {
         className: `badge ${meta.scope === 'core' ? 'badge--neutral' : 'badge--amber'}`,
-        text: formatScope(meta),
+        text: scopeLabel,
       }),
     ]
     if (meta.materialChange) {
@@ -331,7 +472,7 @@ async function renderPolicy(docId) {
 
     const headerChildren = [
       el('div', { className: 'doc-badges' }, badges),
-      el('h1', { className: 'page-title', text: doc.title }),
+      el('h1', { className: 'doc-title', text: doc.title }),
     ]
     if (doc.subtitle) headerChildren.push(el('p', { className: 'doc-subtitle', text: doc.subtitle }))
     if (doc.summaryOfChanges) {
@@ -376,13 +517,7 @@ async function renderPolicy(docId) {
       const children = [el('h2', { text: sec.heading })]
       for (const p of sec.paragraphs || []) children.push(el('p', { text: p }))
       if (sec.bullets?.length) {
-        children.push(
-          el(
-            'ul',
-            {},
-            sec.bullets.map((b) => el('li', { text: b })),
-          ),
-        )
+        children.push(el('ul', {}, sec.bullets.map((b) => el('li', { text: b }))))
       }
       return el('section', { id: `sec-${sec.id}`, className: 'policy-section' }, children)
     })
@@ -396,14 +531,16 @@ async function renderPolicy(docId) {
       el('a', { href: `mailto:${contactEmail}`, className: 'btn', text: contactEmail }),
     ])
 
+    const crumbParts = [el('a', { href: '#/', text: strings.overview })]
+    if (meta.scope === 'product' && meta.appliesTo?.length) {
+      crumbParts.push(el('span', { text: '/' }))
+      crumbParts.push(el('a', { href: '#/products', text: productName(meta.appliesTo[0]) }))
+    }
+    crumbParts.push(el('span', { text: '/' }))
+    crumbParts.push(el('span', { text: docLabel(docId) }))
+
     viewRoot.innerHTML = ''
-    viewRoot.appendChild(
-      el('div', { className: 'breadcrumb' }, [
-        el('a', { href: '#/', text: strings.overview }),
-        el('span', { text: '/' }),
-        el('span', { text: docLabel(docId) }),
-      ]),
-    )
+    viewRoot.appendChild(el('div', { className: 'breadcrumb' }, crumbParts))
     viewRoot.appendChild(el('header', { className: 'doc-header' }, headerChildren))
     viewRoot.appendChild(toc)
     for (const node of sectionNodes) viewRoot.appendChild(node)
@@ -416,15 +553,18 @@ async function renderPolicy(docId) {
 
 async function renderCurrentRoute() {
   if (!manifest) return
-  const docId = parseRoute()
+  const route = parseRoute()
   applyStaticStrings()
-  renderSidebar(docId)
+  updateHeaderTabs(route)
+  renderSidebar(route)
   setMenuOpen(false)
 
-  if (!docId) {
+  if (!route) {
     renderOverview()
+  } else if (route === 'products') {
+    renderProductsDirectory()
   } else {
-    await renderPolicy(docId)
+    await renderPolicy(route)
   }
   window.scrollTo({ top: 0, behavior: 'auto' })
 }
@@ -466,7 +606,6 @@ window.addEventListener('keydown', (e) => {
 
 window.addEventListener('hashchange', renderCurrentRoute)
 
-// Intercept in-document TOC clicks so hash routing doesn't swallow #sec-* anchors
 document.addEventListener('click', (e) => {
   const link = e.target.closest('a[href^="#sec-"]')
   if (!link) return
