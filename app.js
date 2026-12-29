@@ -128,6 +128,190 @@ const PRODUCT_DISPLAY_NAMES = {
   rateli: 'Rateli',
 }
 
+const DOC_MEDIA = {
+  hero: {
+    src: './assets/illustrations/hero-trust.webp',
+    alt: {
+      en: 'Illustration of a protective shield around documents and a padlock',
+      hi: 'दस्तावेज़ों और ताले के चारों ओर सुरक्षा ढाल का चित्रण',
+      bn: 'নথি ও তালার চারপাশে সুরক্ষা ঢালের চিত্রণ',
+    },
+  },
+  'core/privacy': {
+    src: './assets/illustrations/privacy-overview.webp',
+    alt: {
+      en: 'Illustration of personal data protection and privacy controls',
+      hi: 'व्यक्तिगत डेटा सुरक्षा और गोपनीयता नियंत्रण का चित्रण',
+      bn: 'ব্যক্তিগত ডেটা সুরক্ষা ও গোপনীয়তা নিয়ন্ত্রণের চিত্রণ',
+    },
+  },
+  'core/terms': {
+    src: './assets/illustrations/terms-overview.webp',
+    alt: {
+      en: 'Illustration of a balanced service agreement and mutual trust',
+      hi: 'संतुलित सेवा समझौते और आपसी विश्वास का चित्रण',
+      bn: 'ভারসাম্যপূর্ণ পরিষেবা চুক্তি ও পারস্পরিক বিশ্বাসের চিত্রণ',
+    },
+  },
+  'core/cookies': {
+    src: './assets/illustrations/cookies-overview.webp',
+    alt: {
+      en: 'Illustration of browser cookie preferences and toggle controls',
+      hi: 'ब्राउज़र कुकी पसंद और टॉगल नियंत्रण का चित्रण',
+      bn: 'ব্রাউজার কুকি পছন্দ ও টগল নিয়ন্ত্রণের চিত্রণ',
+    },
+  },
+  'products/rateli/privacy': {
+    src: './assets/illustrations/rateli-privacy.webp',
+    alt: {
+      en: 'Illustration of masked quotation fields, privacy shield, and share link clock',
+      hi: 'मास्क किए गए कोटेशन विवरण, सुरक्षा ढाल और शेयर लिंक घड़ी का चित्रण',
+      bn: 'মাস্ক করা কোটেশন তথ্য, সুরক্ষা ঢাল ও শেয়ার লিঙ্ক ঘড়ির চিত্রণ',
+    },
+  },
+  'products/rateli/terms': {
+    src: './assets/illustrations/rateli-terms.webp',
+    alt: {
+      en: 'Illustration of a quotation sheet, trial calendar, AI assistant sparkle, and subscription cycle',
+      hi: 'कोटेशन शीट, ट्रायल कैलेंडर, AI असिस्टेंट और सब्सक्रिप्शन चक्र का चित्रण',
+      bn: 'কোটেশন শিট, ট্রায়াল ক্যালেন্ডার, AI অ্যাসিস্ট্যান্ট ও সাবস্ক্রিপশন চক্রের চিত্রণ',
+    },
+  },
+}
+
+const SVG_ICONS = {
+  eye: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>',
+  edit: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>',
+  toggle: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="5" width="22" height="14" rx="7"/><circle cx="8" cy="12" r="3"/></svg>',
+  userCheck: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg>',
+}
+
+const VISUAL_CONTENT = {
+  'core/privacy:security-and-breach': {
+    type: 'timeline',
+    en: {
+      title: 'Response & protection timelines at a glance',
+      steps: [
+        { value: 'No delay', label: 'Breach alert', note: 'To affected users & DPB', accent: true },
+        { value: '72 hrs', label: 'Board report', note: 'Detailed DPB filing (Rule 7)' },
+        { value: '≥ 12 mo', label: 'Security logs', note: 'Minimum retention (Rule 6)' },
+        { value: '≤ 30 days', label: 'Grievances', note: 'Internal resolution target' },
+      ],
+    },
+    hi: {
+      title: 'सुरक्षा और प्रतिक्रिया समय-सीमा (संक्षेप में)',
+      steps: [
+        { value: 'बिना देरी', label: 'उल्लंघन अलर्ट', note: 'प्रभावित उपयोगकर्ताओं व DPB को', accent: true },
+        { value: '72 घंटे', label: 'बोर्ड रिपोर्ट', note: 'विस्तृत DPB रिपोर्ट (नियम 7)' },
+        { value: '≥ 12 माह', label: 'सुरक्षा लॉग', note: 'न्यूनतम संरक्षण (नियम 6)' },
+        { value: '≤ 30 दिन', label: 'शिकायत समाधान', note: 'आंतरिक निवारण लक्ष्य' },
+      ],
+    },
+    bn: {
+      title: 'সুরক্ষা ও সাড়াদানের সময়সীমা (এক নজরে)',
+      steps: [
+        { value: 'বিলম্ব নয়', label: 'লঙ্ঘন সতর্কতা', note: 'প্রভাবিত ব্যবহারকারী ও DPB-কে', accent: true },
+        { value: '৭২ ঘণ্টা', label: 'বোর্ড রিপোর্ট', note: 'বিস্তারিত DPB প্রতিবেদন (বিধি ৭)' },
+        { value: '≥ ১২ মাস', label: 'নিরাপত্তা লগ', note: 'ন্যূনতম সংরক্ষণ (বিধি ৬)' },
+        { value: '≤ ৩০ দিন', label: 'অভিযোগ নিষ্পত্তি', note: 'অভ্যন্তরীণ সমাধানের লক্ষ্য' },
+      ],
+    },
+  },
+  'core/privacy:rights-and-duties': {
+    type: 'rights',
+    en: {
+      title: 'Your 4 core rights (DPDP Act)',
+      items: [
+        { icon: 'eye', title: 'Access & sharing summary', desc: 'See what personal data we process and who helps process it.' },
+        { icon: 'edit', title: 'Correct, export & erase', desc: 'Fix inaccurate details, export a copy, or request permanent deletion.' },
+        { icon: 'toggle', title: 'Withdraw consent easily', desc: 'Turn off optional cookies, permissions, or features anytime.' },
+        { icon: 'userCheck', title: 'Nominate a representative', desc: 'Name someone to act for you in case of death or incapacity.' },
+      ],
+    },
+    hi: {
+      title: 'आपके 4 मुख्य अधिकार (DPDP अधिनियम)',
+      items: [
+        { icon: 'eye', title: 'पहुँच और साझाकरण सारांश', desc: 'जानें कौन सा डेटा प्रोसेस होता है और किन प्रोसेसरों से साझा हुआ है।' },
+        { icon: 'edit', title: 'सुधार, एक्सपोर्ट और हटाना', desc: 'गलत जानकारी सुधारें, प्रति लें या स्थायी रूप से डेटा हटाएँ।' },
+        { icon: 'toggle', title: 'आसानी से सहमति वापस लें', desc: 'वैकल्पिक कुकी, अनुमतियाँ या फीचर्स कभी भी बंद करें।' },
+        { icon: 'userCheck', title: 'प्रतिनिधि नामित करें', desc: 'मृत्यु या अक्षमता में अपने अधिकारों के लिए किसी व्यक्ति को नामित करें।' },
+      ],
+    },
+    bn: {
+      title: 'আপনার ৪টি মূল অধিকার (DPDP আইন)',
+      items: [
+        { icon: 'eye', title: 'অ্যাক্সেস ও শেয়ারিং সারসংক্ষেপ', desc: 'কোন ব্যক্তিগত ডেটা প্রসেস হচ্ছে ও কারা সহায়ক প্রসেসর তা জানুন।' },
+        { icon: 'edit', title: 'সংশোধন, এক্সপোর্ট ও মুছে ফেলা', desc: 'ভুল তথ্য ঠিক করুন, কপি নিন বা স্থায়ীভাবে মুছে ফেলার অনুরোধ করুন।' },
+        { icon: 'toggle', title: 'সহজে সম্মতি প্রত্যাহার', desc: 'যেকোনো সময় ঐচ্ছিক কুকি, অনুমতি বা ফিচার বন্ধ করুন।' },
+        { icon: 'userCheck', title: 'প্রতিনিধি মনোনীত করুন', desc: 'মৃত্যু বা অক্ষমতার ক্ষেত্রে অধিকার প্রয়োগের জন্য কাউকে মনোনীত করুন।' },
+      ],
+    },
+  },
+  'products/rateli/privacy:retention-schedule': {
+    type: 'timeline',
+    en: {
+      title: 'Rateli data retention at a glance',
+      steps: [
+        { value: '7 days', label: 'Export files', note: 'Auto-deleted after download window' },
+        { value: '30 days', label: 'AI chats', note: 'From last edit in Assistant' },
+        { value: '90 days', label: 'Closed business', note: '+ ~90 days encrypted backup expiry' },
+        { value: '≥ 12 mo', label: 'Security logs', note: 'DPDP Rule 6(1)(e) minimum', accent: true },
+        { value: '5 years', label: 'Quotations', note: 'Auto-deleted after creation' },
+      ],
+    },
+    hi: {
+      title: 'Rateli डेटा संरक्षण समय-सीमा (एक नज़र में)',
+      steps: [
+        { value: '7 दिन', label: 'एक्सपोर्ट फ़ाइलें', note: 'डाउनलोड अवधि के बाद हटती हैं' },
+        { value: '30 दिन', label: 'AI चैट', note: 'अंतिम बदलाव से' },
+        { value: '90 दिन', label: 'बंद व्यवसाय', note: '+ ~90 दिन बैकअप समाप्ति' },
+        { value: '≥ 12 माह', label: 'सुरक्षा लॉग', note: 'DPDP नियम 6(1)(e) न्यूनतम', accent: true },
+        { value: '5 वर्ष', label: 'कोटेशन', note: 'बनने के बाद स्वतः हटाए जाते हैं' },
+      ],
+    },
+    bn: {
+      title: 'Rateli ডেটা সংরক্ষণ সময়সীমা (এক নজরে)',
+      steps: [
+        { value: '৭ দিন', label: 'এক্সপোর্ট ফাইল', note: 'ডাউনলোডের পরে স্বয়ংক্রিয়ভাবে মোছে' },
+        { value: '৩০ দিন', label: 'AI চ্যাট', note: 'শেষ পরিবর্তনের পর থেকে' },
+        { value: '৯০ দিন', label: 'বন্ধ ব্যবসা', note: '+ ~৯০ দিন ব্যাকআপ মেয়াদ শেষ' },
+        { value: '≥ ১২ মাস', label: 'নিরাপত্তা লগ', note: 'DPDP বিধি ৬(১)(e) ন্যূনতম', accent: true },
+        { value: '৫ বছর', label: 'কোটেশন', note: 'তৈরির পর স্বয়ংক্রিয়ভাবে মোছে' },
+      ],
+    },
+  },
+  'products/rateli/terms:after-plan-ends': {
+    type: 'timeline',
+    en: {
+      title: 'Plan lifecycle at a glance',
+      steps: [
+        { value: '15 days', label: 'Free trial', note: 'No payment details upfront', accent: true },
+        { value: 'View-only', label: 'After expiry', note: 'View, share & export allowed' },
+        { value: '30 / 7 / 1d', label: 'Reminders', note: 'Sent to Owner before deletion' },
+        { value: '90 days', label: 'Data deleted', note: 'Unless renewed before deadline' },
+      ],
+    },
+    hi: {
+      title: 'प्लान जीवनचक्र (एक नज़र में)',
+      steps: [
+        { value: '15 दिन', label: 'फ्री ट्रायल', note: 'शुरुआती भुगतान विवरण नहीं', accent: true },
+        { value: 'व्यू-ओनली', label: 'समाप्ति के बाद', note: 'देखें, शेयर और एक्सपोर्ट करें' },
+        { value: '30 / 7 / 1 दिन', label: 'रिमाइंडर', note: 'हटाने से पहले Owner को सूचना' },
+        { value: '90 दिन', label: 'डेटा हटना', note: 'समय से पहले रिन्यू न करने पर' },
+      ],
+    },
+    bn: {
+      title: 'প্ল্যান জীবনচক্র (এক নজরে)',
+      steps: [
+        { value: '১৫ দিন', label: 'ফ্রি ট্রায়াল', note: 'আগাম পেমেন্ট তথ্য লাগে না', accent: true },
+        { value: 'ভিউ-অনলি', label: 'মেয়াদ শেষে', note: 'দেখা, শেয়ার ও এক্সপোর্ট চালু' },
+        { value: '৩০ / ৭ / ১ দিন', label: 'রিমাইন্ডার', note: 'মোছার আগে Owner-কে জানানো হয়' },
+        { value: '৯০ দিন', label: 'ডেটা মোছা', note: 'সময়সীমার আগে নবায়ন না করলে' },
+      ],
+    },
+  },
+}
+
 const LOCALE_KEY = 'olbyte_policies_lang'
 const docCache = new Map()
 
@@ -338,6 +522,54 @@ function renderSidebar(activeRoute) {
   }
 }
 
+function buildSectionVisual(docId, secId) {
+  const spec = VISUAL_CONTENT[`${docId}:${secId}`]
+  if (!spec) return null
+  const localized = spec[currentLang] || spec.en
+  if (!localized) return null
+
+  if (spec.type === 'timeline') {
+    const gridClass = localized.steps.length === 5 ? 'timeline-grid timeline-grid--5' : 'timeline-grid'
+    return el('div', { className: 'visual-card', role: 'region', 'aria-label': localized.title }, [
+      el('p', { className: 'visual-card__title', text: localized.title }),
+      el(
+        'div',
+        { className: gridClass },
+        localized.steps.map((step) =>
+          el('div', { className: `timeline-step${step.accent ? ' timeline-step--accent' : ''}` }, [
+            el('span', { className: 'timeline-step__value', text: step.value }),
+            el('span', { className: 'timeline-step__label', text: step.label }),
+            el('span', { className: 'timeline-step__note', text: step.note }),
+          ]),
+        ),
+      ),
+    ])
+  }
+
+  if (spec.type === 'rights') {
+    return el('div', { className: 'visual-card', role: 'region', 'aria-label': localized.title }, [
+      el('p', { className: 'visual-card__title', text: localized.title }),
+      el(
+        'div',
+        { className: 'rights-grid' },
+        localized.items.map((item) => {
+          const iconWrap = el('span', { className: 'rights-tile__icon', 'aria-hidden': 'true' })
+          iconWrap.innerHTML = SVG_ICONS[item.icon] || ''
+          return el('div', { className: 'rights-tile' }, [
+            iconWrap,
+            el('div', {}, [
+              el('p', { className: 'rights-tile__title', text: item.title }),
+              el('p', { className: 'rights-tile__desc', text: item.desc }),
+            ]),
+          ])
+        }),
+      ),
+    ])
+  }
+
+  return null
+}
+
 function buildProductGroupCards() {
   const strings = ui()
   const productGroups = groupByProduct()
@@ -345,20 +577,32 @@ function buildProductGroupCards() {
 
   for (const [slug, entries] of productGroups.entries()) {
     const displayName = productName(slug)
-    const rows = entries.map(([docId, meta]) =>
-      el('li', {}, [
+    const rows = entries.map(([docId, meta]) => {
+      const media = DOC_MEDIA[docId]
+      const thumbNode = media
+        ? el('img', {
+            src: media.src,
+            alt: media.alt[currentLang] || media.alt.en,
+            className: 'product-row__thumb',
+            loading: 'lazy',
+          })
+        : null
+      return el('li', {}, [
         el('a', { href: `#/${docId}`, className: 'product-row' }, [
-          el('div', { className: 'product-row__main' }, [
-            el('h4', { className: 'product-row__title', text: `${displayName} — ${docLabel(docId)}` }),
-            el('p', { className: 'product-row__summary', text: meta.summary }),
+          el('div', { className: 'product-row__lead' }, [
+            thumbNode,
+            el('div', { className: 'product-row__main' }, [
+              el('h4', { className: 'product-row__title', text: `${displayName} — ${docLabel(docId)}` }),
+              el('p', { className: 'product-row__summary', text: meta.summary }),
+            ]),
           ]),
           el('div', { className: 'product-row__meta' }, [
             el('span', { className: 'badge badge--neutral mono', text: `v${meta.version}` }),
             el('span', { text: `${strings.readMore} →` }),
           ]),
         ]),
-      ]),
-    )
+      ])
+    })
 
     nodes.push(
       el('section', { className: 'product-group' }, [
@@ -388,22 +632,47 @@ function renderOverview() {
   document.title = `${manifest.organization.name} ${strings.brandSub}`
 
   const coreEntries = Object.entries(manifest.documents).filter(([, m]) => m.scope === 'core')
-  const coreCards = coreEntries.map(([docId, meta]) =>
-    el('a', { href: `#/${docId}`, className: 'core-card' }, [
-      el('h3', { className: 'core-card__title', text: docLabel(docId) }),
-      el('p', { className: 'core-card__desc', text: meta.summary }),
-      el('div', { className: 'core-card__foot' }, [
-        el('span', { className: 'mono badge badge--neutral', text: `v${meta.version}` }),
-        el('span', { text: `${strings.readMore} →` }),
+  const coreCards = coreEntries.map(([docId, meta]) => {
+    const media = DOC_MEDIA[docId]
+    return el('a', { href: `#/${docId}`, className: 'core-card' }, [
+      media
+        ? el('div', { className: 'core-card__media' }, [
+            el('img', {
+              src: media.src,
+              alt: media.alt[currentLang] || media.alt.en,
+              className: 'core-card__img',
+              loading: 'lazy',
+            }),
+          ])
+        : null,
+      el('div', { className: 'core-card__body' }, [
+        el('h3', { className: 'core-card__title', text: docLabel(docId) }),
+        el('p', { className: 'core-card__desc', text: meta.summary }),
+        el('div', { className: 'core-card__foot' }, [
+          el('span', { className: 'mono badge badge--neutral', text: `v${meta.version}` }),
+          el('span', { text: `${strings.readMore} →` }),
+        ]),
       ]),
-    ]),
-  )
+    ])
+  })
 
+  const heroMedia = DOC_MEDIA.hero
   viewRoot.innerHTML = ''
   viewRoot.appendChild(
-    el('header', { className: 'hero' }, [
-      el('h1', { className: 'hero__title', text: strings.heroTitle }),
-      el('p', { className: 'hero__lead', text: strings.heroLead }),
+    el('header', { className: 'hero hero--split' }, [
+      el('div', {}, [
+        el('h1', { className: 'hero__title', text: strings.heroTitle }),
+        el('p', { className: 'hero__lead', text: strings.heroLead }),
+      ]),
+      el('div', { className: 'hero__media' }, [
+        el('img', {
+          src: heroMedia.src,
+          alt: heroMedia.alt[currentLang] || heroMedia.alt.en,
+          className: 'hero__img',
+          width: '400',
+          height: '300',
+        }),
+      ]),
     ]),
   )
 
@@ -509,6 +778,19 @@ async function renderPolicy(docId) {
       )
     }
 
+    const docMedia = DOC_MEDIA[docId]
+    if (docMedia) {
+      headerChildren.push(
+        el('div', { className: 'doc-banner' }, [
+          el('img', {
+            src: docMedia.src,
+            alt: docMedia.alt[currentLang] || docMedia.alt.en,
+            className: 'doc-banner__img',
+          }),
+        ]),
+      )
+    }
+
     const printBtn = el('button', { type: 'button', className: 'btn', text: strings.printPdf })
     printBtn.addEventListener('click', () => window.print())
     headerChildren.push(
@@ -535,6 +817,8 @@ async function renderPolicy(docId) {
       if (sec.bullets?.length) {
         children.push(el('ul', {}, sec.bullets.map((b) => el('li', { text: b }))))
       }
+      const visual = buildSectionVisual(docId, sec.id)
+      if (visual) children.push(visual)
       return el('section', { id: `sec-${sec.id}`, className: 'policy-section' }, children)
     })
 
