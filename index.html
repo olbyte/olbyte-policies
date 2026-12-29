@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Olbyte™ Policies — Terms, Privacy &amp; Cookie Policies</title>
+    <meta
+      name="description"
+      content="Centralized, versioned Terms of Service, Privacy Policy, Cookie Policy, and product-specific addenda for Olbyte™ websites and apps."
+    />
+    <meta name="theme-color" content="#fafaf9" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314181f'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='14'%3Eob%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <a class="brand" href="#/" aria-label="Olbyte Policies Home">
+          <span class="brand__mark" aria-hidden="true">ob</span>
+          <span class="brand__text">
+            <strong>Olbyte<sup class="tm">™</sup></strong>
+            <span class="brand__sub" data-i18n="brandSub">Policies</span>
+          </span>
+        </a>
+
+        <div class="topbar__actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="hi">हि</button>
+            <button type="button" class="lang-btn" data-lang="bn">বা</button>
+          </div>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-expanded="false"
+            aria-controls="sidebarNav"
+            aria-label="Toggle navigation"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" id="sidebarNav" aria-label="Policies navigation">
+        <div class="sidebar__inner">
+          <a href="#/" class="nav-home" id="navHomeLink">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5" />
+              <path d="M5 10v10h14V10" />
+            </svg>
+            <span data-i18n="overview">Overview</span>
+          </a>
+
+          <nav id="sidebarGroups" class="sidebar__groups"></nav>
+
+          <div class="sidebar__footer">
+            <a href="./manifest.json" target="_blank" rel="noopener" class="meta-link">
+              <span>manifest.json</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://olbyte.com" target="_blank" rel="noopener" class="meta-link">
+              <span>olbyte.com</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <main id="content" class="main" tabindex="-1">
+        <div id="viewRoot" class="content-wrap">
+          <div class="loading-state" role="status">Loading policies…</div>
+        </div>
+
+        <footer class="footer">
+          <div class="footer__inner">
+            <p id="footerCopy">© 2026 Olbyte™ · Bongaon, West Bengal, India</p>
+            <div class="footer__links">
+              <a href="#/core/terms" data-i18n="navTerms">Terms</a>
+              <a href="#/core/privacy" data-i18n="navPrivacy">Privacy</a>
+              <a href="#/core/cookies" data-i18n="navCookies">Cookies</a>
+              <a href="mailto:support@olbyte.com">support@olbyte.com</a>
+            </div>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <div class="backdrop" id="navBackdrop" hidden></div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

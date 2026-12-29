@@ -1,14 +1,23 @@
 # olbyte-policies
 
-Centralized, versioned legal policies for **Olbyte™** — served as static JSON for websites (`olbyte.com`, `rateli.olbyte.com`) and mobile apps, with automated CI/CD webhook alerts when policy versions change.
+Centralized, versioned legal policies **and** responsive static website for **Olbyte™** — served as static JSON for websites (`olbyte.com`, `rateli.olbyte.com`) and mobile apps, with automated CI/CD webhook alerts when policy versions change.
 
-## Architecture
+## What's Inside
 
-Follows a **hybrid centralized model**:
-
+- **Centralized Policies Website (`index.html`, `styles.css`, `app.js`)** — zero-build, responsive, print/PDF-friendly legal portal with hash routing (`#/core/terms`, `#/core/privacy`, `#/products/rateli/terms`, etc.), multilingual UI (`EN` / `हिन्दी` / `বাংলা`), inline table of contents, version/change callouts, and Raw JSON links.
 - **`core/`** — Single Terms of Service, Privacy Policy, and Cookie Policy shared across all Olbyte products.
 - **`products/<name>/`** — Short product-specific addenda only for rules unique to that product (for example, Rateli's 15-day trial, Google Play billing, and AI Assistant Beta).
 - **`manifest.json`** — Tiny index of current versions, effective dates, change flags (`materialChange`, `requiresReaccept`), and locale paths (`en`, `hi`, `bn`).
+
+## Hosting (Cloudflare Pages / GitHub Pages)
+
+Deploy the repository root (`.`) with **no build command**:
+
+- **Build command:** *(empty)*
+- **Output directory:** `.`
+- **Custom domain:** `policies.olbyte.com`
+
+Both the human-readable website (`https://policies.olbyte.com/`) and the machine-readable JSON API (`https://policies.olbyte.com/manifest.json`, `/core/terms/en.json`, etc.) are served from the exact same deployment.
 
 ## How Web & Mobile Apps Consume It
 
@@ -33,38 +42,10 @@ Follows a **hybrid centralized model**:
 | `LEGAL_WEBHOOK_ENDPOINTS` | Secret | JSON map of product webhook URLs, e.g. `{"rateli":"https://api.rateli.olbyte.com/webhooks/policies"}` |
 | `LEGAL_WEBHOOK_SECRET` | Secret | Shared HMAC-SHA256 secret used for `X-Olbyte-Signature` |
 
-## Webhook Payload
-
-```json
-{
-  "event": "policy.updated",
-  "timestamp": "2026-12-29T00:00:00.000Z",
-  "organization": "Olbyte™",
-  "manifestUrl": "https://policies.olbyte.com/manifest.json",
-  "change": {
-    "documentId": "core/terms",
-    "previousVersion": "1.0.0",
-    "version": "1.1.0",
-    "effectiveDate": "2027-01-15",
-    "scope": "core",
-    "appliesTo": ["all"],
-    "materialChange": true,
-    "requiresReaccept": true,
-    "summary": "Clarified account deletion timeline.",
-    "urls": {
-      "en": "https://policies.olbyte.com/core/terms/en.json",
-      "hi": "https://policies.olbyte.com/core/terms/hi.json",
-      "bn": "https://policies.olbyte.com/core/terms/bn.json"
-    }
-  }
-}
-```
-
-Verify the `X-Olbyte-Signature` header (`sha256=<hex>`) against the raw request body using `LEGAL_WEBHOOK_SECRET` before dispatching in-app banners, push notifications, or emails to users.
-
-## Local Scripts
+## Local Preview & Validation
 
 ```bash
-npm run validate      # Validate manifest.json and all locale JSON files
-npm run notify:dry    # Dry-run webhook diff against HEAD~1
+python3 -m http.server 4175   # Preview website & JSON locally
+npm run validate              # Validate manifest.json and all locale JSON files
+npm run notify:dry            # Dry-run webhook diff against HEAD~1
 ```
