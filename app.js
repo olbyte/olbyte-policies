@@ -179,8 +179,28 @@ function parseRoute() {
   return cleaned || null
 }
 
+function productMeta(slug) {
+  return manifest?.products?.[slug] || null
+}
+
 function productName(slug) {
-  return PRODUCT_DISPLAY_NAMES[slug] || slug.charAt(0).toUpperCase() + slug.slice(1)
+  return productMeta(slug)?.name || PRODUCT_DISPLAY_NAMES[slug] || slug.charAt(0).toUpperCase() + slug.slice(1)
+}
+
+function productIconNode(slug, imgClass, fallbackClass, sizePx) {
+  const displayName = productName(slug)
+  const logo = productMeta(slug)?.logo
+  if (logo) {
+    const src = logo.startsWith('http') ? logo : `.${logo.startsWith('/') ? logo : `/${logo}`}`
+    return el('img', {
+      src,
+      alt: `${displayName} logo`,
+      className: imgClass,
+      width: String(sizePx),
+      height: String(sizePx),
+    })
+  }
+  return el('span', { className: fallbackClass, 'aria-hidden': 'true', text: displayName[0].toLowerCase() })
 }
 
 function docLabel(docId) {
@@ -287,7 +307,7 @@ function renderSidebar(activeRoute) {
       const displayName = productName(slug)
       wrapper.appendChild(
         el('div', { className: 'nav-group__product' }, [
-          el('span', { className: 'nav-group__dot', 'aria-hidden': 'true', text: displayName[0].toLowerCase() }),
+          productIconNode(slug, 'nav-group__logo', 'nav-group__dot', 22),
           el('span', { text: displayName }),
         ]),
       )
@@ -344,11 +364,7 @@ function buildProductGroupCards() {
       el('section', { className: 'product-group' }, [
         el('div', { className: 'product-group__head' }, [
           el('div', { className: 'product-group__identity' }, [
-            el('span', {
-              className: 'product-group__icon',
-              'aria-hidden': 'true',
-              text: displayName[0].toLowerCase(),
-            }),
+            productIconNode(slug, 'product-group__logo', 'product-group__icon', 38),
             el('div', {}, [
               el('h3', { className: 'product-group__name', text: displayName }),
               el('p', { className: 'product-group__sub', text: strings.productMetaSub }),

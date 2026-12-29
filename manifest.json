@@ -6,7 +6,15 @@
     "email": "support@olbyte.com",
     "location": "Bongaon, West Bengal, India",
     "udyamRegistration": "UDYAM-WB-14-0279180",
-    "website": "https://olbyte.com"
+    "website": "https://olbyte.com",
+    "logo": "/assets/olbyte-logo.png"
+  },
+  "products": {
+    "rateli": {
+      "name": "Rateli",
+      "logo": "/assets/rateli-logo.svg",
+      "url": "https://rateli.olbyte.com"
+    }
   },
   "updatedAt": "2026-12-29T00:00:00Z",
   "defaultLocale": "en",
