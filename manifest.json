@@ -16,18 +16,18 @@
       "url": "https://rateli.olbyte.com"
     }
   },
-  "updatedAt": "2026-12-29T00:00:00Z",
+  "updatedAt": "2026-12-29T18:00:00Z",
   "defaultLocale": "en",
   "supportedLocales": ["en", "hi", "bn"],
   "documents": {
     "core/terms": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "effectiveDate": "2026-12-29",
       "scope": "core",
       "appliesTo": ["all"],
-      "materialChange": false,
-      "requiresReaccept": false,
-      "summary": "Initial centralized Olbyte Terms of Service applicable across all websites and products.",
+      "materialChange": true,
+      "requiresReaccept": true,
+      "summary": "Added 18+ eligibility & business authority, account/team rules, B2B Data Processor terms (DPDP s.8(2) & Rule 6(1)(f)), communications/third-party disclaimers, suspension/appeal/termination, 12-month liability cap & indemnity, 30-day change notice, complaint policy, West Bengal courts, and full EN/HI/BN parity.",
       "locales": {
         "en": "/core/terms/en.json",
         "hi": "/core/terms/hi.json",
@@ -35,13 +35,13 @@
       }
     },
     "core/privacy": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "effectiveDate": "2026-12-29",
       "scope": "core",
       "appliesTo": ["all"],
-      "materialChange": false,
-      "requiresReaccept": false,
-      "summary": "Initial centralized Olbyte Privacy Policy aligned with Indian data protection practices.",
+      "materialChange": true,
+      "requiresReaccept": true,
+      "summary": "Aligned with DPDP Act 2023 & DPDP Rules 2025 (Data Fiduciary terminology, itemised data & purposes, processor & cross-border disclosures, 1-year security log retention, breach notice, Data Principal rights including nomination & DPB escalation, 18+ restriction, 30-day grievance response) with full EN/HI/BN parity.",
       "locales": {
         "en": "/core/privacy/en.json",
         "hi": "/core/privacy/hi.json",
@@ -49,13 +49,13 @@
       }
     },
     "core/cookies": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "effectiveDate": "2026-12-29",
       "scope": "core",
       "appliesTo": ["all"],
       "materialChange": false,
       "requiresReaccept": false,
-      "summary": "Initial centralized Cookie Policy for Olbyte web properties.",
+      "summary": "Clarified scope to exclude zero-cookie product sites such as rateli.olbyte.com, added comparable-ease consent withdrawal note, and restored EN/HI/BN parity.",
       "locales": {
         "en": "/core/cookies/en.json",
         "hi": "/core/cookies/hi.json",
@@ -63,13 +63,13 @@
       }
     },
     "products/rateli/terms": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "effectiveDate": "2026-12-29",
       "scope": "product",
       "appliesTo": ["rateli"],
-      "materialChange": false,
-      "requiresReaccept": false,
-      "summary": "Product-specific Terms addendum for Rateli (free trial, subscriptions, Google Play billing, AI Assistant Beta).",
+      "materialChange": true,
+      "requiresReaccept": true,
+      "summary": "Backported live rateli.olbyte.com terms (India/18+ eligibility, app store/website billing, price changes, failed payment grace, refunds, view-only expiry with 30/7/1-day reminders, 5-year quotation history, link expiry, AI credit terms) with full EN/HI/BN parity.",
       "locales": {
         "en": "/products/rateli/terms/en.json",
         "hi": "/products/rateli/terms/hi.json",
@@ -77,13 +77,13 @@
       }
     },
     "products/rateli/privacy": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "effectiveDate": "2026-12-29",
       "scope": "product",
       "appliesTo": ["rateli"],
-      "materialChange": false,
-      "requiresReaccept": false,
-      "summary": "Product-specific Privacy addendum for Rateli (quotation sharing, AI masking, support consent, account deletion).",
+      "materialChange": true,
+      "requiresReaccept": true,
+      "summary": "Backported all live rateli.olbyte.com privacy disclosures (itemised Rateli data & Google API Limited Use, customer data & shared link details, AI non-training & file deletion, exact retention schedule updated to 1-year security logs per DPDP Rule 6(1)(e), support consent legal exception, delete-account nuances, zero-cookie site) with full EN/HI/BN parity.",
       "locales": {
         "en": "/products/rateli/privacy/en.json",
         "hi": "/products/rateli/privacy/hi.json",

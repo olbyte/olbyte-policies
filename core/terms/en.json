@@ -1,65 +1,156 @@
 {
   "id": "core/terms",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "effectiveDate": "2026-12-29",
   "locale": "en-IN",
   "title": "Olbyte Terms of Service",
-  "subtitle": "Centralized terms applicable across Olbyte websites, mobile apps, and services.",
-  "summaryOfChanges": "Initial centralized Terms of Service for Olbyte.",
+  "subtitle": "Centralized terms applicable across Olbyte™ websites, mobile apps, and services.",
+  "summaryOfChanges": "Added 18+ eligibility & business authority, account/team rules, B2B Data Processor terms (DPDP s.8(2) & Rule 6(1)(f)), communications/third-party disclaimers, suspension/appeal/termination, 12-month liability cap & indemnity, 30-day change notice, complaint policy, West Bengal courts, and boilerplate; restored EN/HI/BN parity.",
   "sections": [
     {
       "id": "overview",
-      "heading": "1. Overview",
+      "heading": "1. Overview and eligibility",
       "paragraphs": [
         "These Terms of Service govern your access to and use of websites, mobile applications, and software provided by Olbyte™ (\"Olbyte\", \"we\", \"us\"), an MSME-registered business located in Bongaon, West Bengal, India (Udyam Registration: UDYAM-WB-14-0279180).",
-        "Some products include short product-specific additional terms (for example, trial periods, subscriptions, or Beta features). If a product-specific term conflicts with these general terms, the product-specific term applies for that product."
+        "By creating an account or using an Olbyte service, you agree to these Terms, our Privacy Policy (https://policies.olbyte.com/#/core/privacy), and any applicable product-specific additional terms. If you use a service for a business, these Terms bind both you and that business, and you confirm you are authorised to accept them on its behalf. If you do not agree, do not use the service.",
+        "You must be 18 years or older to create an account. If a product-specific term conflicts with these general terms, the product-specific term applies for that product."
       ],
       "bullets": []
     },
     {
-      "id": "acceptable-use",
-      "heading": "2. Acceptable use",
+      "id": "accounts-and-security",
+      "heading": "2. Your account and team",
       "paragraphs": [
-        "You agree to use Olbyte services lawfully and respectfully."
+        "Provide accurate details when creating an account and keep them up to date."
       ],
       "bullets": [
-        "Do not misuse, probe, disrupt, or attempt unauthorized access to our systems or other users' accounts.",
-        "Do not use our services to transmit unlawful, fraudulent, or harmful content.",
-        "Keep your login credentials and device access secure."
+        "Keep your login credentials and device access secure. Do not share one account between multiple people — use team invitations where supported.",
+        "A workspace or business Owner manages team access, billing, and closure, and is responsible for actions taken by team members under that workspace.",
+        "You are responsible for activity in your account. If you suspect unauthorised access, change your password and email support@olbyte.com immediately."
+      ]
+    },
+    {
+      "id": "acceptable-use",
+      "heading": "3. Acceptable use",
+      "paragraphs": [
+        "You agree to use Olbyte services lawfully and respectfully. If someone reports a business name, document, or content as unlawful or misleading, we may pass the complaint to you, ask you to update it, or temporarily hold the workspace for review until resolved."
+      ],
+      "bullets": [
+        "Do not use another brand's name, an abusive name, or a name you are not authorised to use.",
+        "Do not send false, misleading, spam, fraudulent, unlawful, or harmful content.",
+        "Do not upload other people's personal data unless you have the lawful right to do so.",
+        "Do not resell an Olbyte service or offer a commercial service built on it without our written permission.",
+        "Do not copy, modify, reverse engineer, or take apart our software except where law permits.",
+        "Do not probe, disrupt, scrape in bulk, or attempt unauthorised access to our systems or other users' accounts, or bypass plan limits (such as sharing accounts).",
+        "Do not use accounts to harm Olbyte or another business, including through fake documents, reviews, or complaints."
       ]
     },
     {
       "id": "content-ownership",
-      "heading": "3. Your data and our software",
+      "heading": "4. Your data and our software",
       "paragraphs": [
-        "You retain ownership of the business records, customer entries, and documents you upload or create using Olbyte products. You grant Olbyte only the limited permission needed to store, process, display, and back up your content so the service functions properly.",
-        "All Olbyte software, branding, trademarks, and designs remain the property of Olbyte™."
+        "You retain ownership of the business records, customer entries, and documents you upload or create using Olbyte products. You grant Olbyte only the limited permission needed to store, process, display, print, back up, and share your content so the service functions properly.",
+        "All Olbyte software, product names, branding, trademarks, logos, and website designs remain the property of Olbyte™. Using our services gives you no right to use our names or logos."
       ],
       "bullets": []
     },
     {
-      "id": "availability",
-      "heading": "4. Service updates and availability",
+      "id": "data-protection-roles",
+      "heading": "5. Handling your customers' personal data",
       "paragraphs": [
-        "We work to keep our services reliable and accurate, but software may occasionally experience maintenance windows, outages, or updates. Beta or early-release features are provided on an \"as-is\" basis and may evolve over time."
+        "For personal data about your own customers, clients, or leads that you add to an Olbyte business product, your business acts as the Data Fiduciary (deciding why and how that data is used) and Olbyte acts as your Data Processor under the DPDP Act, 2023. You confirm that you have provided required notices and hold valid consent or another lawful basis to add and use those individuals' details.",
+        "As your Data Processor (DPDP Act Section 8(2) and Rule 6(1)(f)), Olbyte will:"
+      ],
+      "bullets": [
+        "Process that data solely to provide the service and in accordance with these Terms and your instructions.",
+        "Protect it with reasonable security safeguards and require equivalent safeguards from any service providers (sub-processors) who help run the service.",
+        "Notify you without undue delay if we become aware of a personal data breach affecting it.",
+        "Provide reasonable assistance when an individual asks you to access, correct, or erase their personal data.",
+        "Delete it after your workspace closes, in line with our Privacy Policy and applicable product addendum."
+      ]
+    },
+    {
+      "id": "communications-and-third-parties",
+      "heading": "6. Service messages and third-party services",
+      "paragraphs": [
+        "We send essential service communications — such as sign-in codes, reminders, plan and billing notices, security alerts, and support replies — by email or app notifications. Essential account and plan emails cannot be opted out of while your account is active; you control notification display in your device settings. If we ever send news or promotional offers, you may opt out at any time.",
+        "Some features integrate with third-party services (for example sign-in providers, app stores, payment processors, AI services, messaging apps, or sharing destinations). Their own terms and privacy policies apply when you use them, and Olbyte is not responsible for third-party services."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "availability-and-beta",
+      "heading": "7. Service updates, availability, and Beta features",
+      "paragraphs": [
+        "We work to keep our services reliable and accurate, but software may occasionally experience maintenance windows, updates, or outages. Features evolve as we improve our products. Features marked Beta may contain errors, change, or be discontinued at any time. If a change removes a feature included in a paid plan, we will notify affected customers beforehand."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "suspension-and-termination",
+      "heading": "8. Suspension, closing accounts, and discontinuation",
+      "paragraphs": [
+        "If we ever discontinue an Olbyte product, we will give at least 30 days' advance notice so you can export your data."
+      ],
+      "bullets": [
+        "You may close your account or workspace from product settings or by emailing support@olbyte.com, subject to the retention window in the relevant product addendum.",
+        "We may suspend a workspace if it breaches these Terms, if we reasonably believe it is being used unlawfully, or if required by law. Users see the reason in the app where permitted.",
+        "While suspended, your data is preserved and you may appeal by writing to support@olbyte.com within 30 days for review.",
+        "For repeated or serious breaches, we may close a workspace after notifying the Owner and giving an opportunity to export data, unless prohibited by law."
+      ]
+    },
+    {
+      "id": "liability-and-indemnity",
+      "heading": "9. Disclaimers, liability limit, and indemnity",
+      "paragraphs": [
+        "Olbyte services are provided on an \"as is\" and \"as available\" basis. We cannot guarantee uninterrupted or error-free operation.",
+        "To the extent permitted by applicable law, Olbyte is not liable for indirect, incidental, or consequential losses such as lost profits, lost business, or lost orders. Our total aggregate liability for any claim relating to a service is limited to the total amount you paid Olbyte for that service during the 12 months preceding the claim.",
+        "If a third party brings a claim against Olbyte arising from your documents or business records, personal data you added without lawful authority, or your breach of these Terms or applicable law, you agree to cover Olbyte's reasonable costs and losses resulting from that claim.",
+        "Nothing in these Terms limits any right or remedy under Indian law that cannot be waived."
       ],
       "bullets": []
     },
     {
       "id": "changes",
-      "heading": "5. Changes to these terms",
+      "heading": "10. Changes to these terms",
       "paragraphs": [
-        "When we update these terms, we increment the version number in this centralized repository and update the effective date. For material changes, we notify affected users through in-app notices, push notifications, or email before or when the change takes effect."
+        "When we update these Terms, we increment the version number in this centralized repository (https://policies.olbyte.com/#/core/terms) and update the effective date. For material changes, we notify affected users in-app or by email at least 30 days before the change takes effect.",
+        "If you do not agree with a change, you may cancel your subscription or close your account before it takes effect. Continuing to use the service after the effective date means you accept the updated Terms."
       ],
       "bullets": []
     },
     {
-      "id": "governing-law",
-      "heading": "6. Governing law and contact",
+      "id": "complaints",
+      "heading": "11. Complaints and honest reporting",
       "paragraphs": [
-        "These terms are governed by the laws of India. For questions regarding these terms, contact us at support@olbyte.com."
+        "To report a problem, misuse, or a policy violation, email support@olbyte.com or use in-app support where available. Include your name, how we can reach you, the relevant link, document, or account, what is wrong, and any supporting details (plus proof of authority if acting for someone else).",
+        "We aim to review and settle genuine complaints as soon as possible and within 30 days (one month) of receipt, or sooner where law requires. We may request extra details and hear the other side before acting.",
+        "Do not impersonate someone, fabricate evidence, or submit knowingly false or abusive complaints to harm a competitor. We may close knowingly false, abusive, or repetitive complaints with no new information and state why. An honest mistake or honest negative review is never a breach of these Terms."
       ],
       "bullets": []
+    },
+    {
+      "id": "governing-law-and-disputes",
+      "heading": "12. Governing law and disputes",
+      "paragraphs": [
+        "These Terms are governed by the laws of India. Before starting formal legal proceedings, please contact us first (Section 11) and allow 30 days to try to resolve the dispute informally. This does not stop either party from seeking urgent court relief.",
+        "Unresolved disputes regarding these Terms or Olbyte services are subject to the courts in West Bengal, India, having jurisdiction. Nothing here takes away your right to approach any court, consumer forum, or statutory authority permitted by law."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "general",
+      "heading": "13. General terms and contact",
+      "paragraphs": [
+        "For questions regarding these Terms, email support@olbyte.com."
+      ],
+      "bullets": [
+        "These Terms, our Privacy Policy, and applicable product addenda form the entire agreement between you and Olbyte for that service.",
+        "If any provision cannot be enforced, the remaining provisions continue in full force.",
+        "Delay in enforcing a right does not waive our right to enforce it later.",
+        "Neither party is liable for delays or failures caused by events beyond reasonable control (such as power or network outages, natural disasters, or government orders).",
+        "You may not assign this agreement without our written consent. Olbyte may transfer it to a successor acquiring the service, and we will notify you."
+      ]
     }
   ],
   "contact": {

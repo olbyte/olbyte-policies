@@ -1,72 +1,125 @@
 {
   "id": "core/privacy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "effectiveDate": "2026-12-29",
   "locale": "en-IN",
   "title": "Olbyte Privacy Policy",
-  "subtitle": "How Olbyte collects, uses, protects, and deletes information across our websites and products.",
-  "summaryOfChanges": "Initial centralized Privacy Policy aligned with Indian data protection practices.",
+  "subtitle": "How Olbyte™ collects, uses, protects, retains, and deletes personal data across our websites, mobile apps, and services — aligned with India's Digital Personal Data Protection (DPDP) Act, 2023 and DPDP Rules, 2025.",
+  "summaryOfChanges": "Expanded to align with DPDP Act 2023 & DPDP Rules 2025 (Data Fiduciary terminology, itemised data & purposes, processor & cross-border disclosures, 1-year security log retention, breach notice, Data Principal rights including nomination & DPB escalation, 18+ restriction, and 30-day grievance response) and added full EN/HI/BN parity.",
   "sections": [
     {
-      "id": "controller",
-      "heading": "1. Data controller",
+      "id": "fiduciary",
+      "heading": "1. Data Fiduciary and contact",
       "paragraphs": [
-        "The data controller responsible for personal information under this policy is Olbyte™, located at Bongaon, West Bengal, India (Udyam Registration: UDYAM-WB-14-0279180).",
-        "For privacy requests, corrections, or deletion, email support@olbyte.com."
+        "Under India's Digital Personal Data Protection (DPDP) Act, 2023, the Data Fiduciary responsible for personal data collected under this policy is Olbyte™ (\"Olbyte\", \"we\", \"us\"), an MSME-registered business located at Bongaon, West Bengal, India (Udyam Registration: UDYAM-WB-14-0279180).",
+        "This notice is designed to be clear and understandable on its own, and is offered in English, Hindi, and Bengali (https://policies.olbyte.com/#/core/privacy). Product-specific addenda provide additional itemised details for individual products such as Rateli (https://policies.olbyte.com/#/products/rateli/privacy).",
+        "For questions about how we process your personal data, to exercise your rights, or to raise a grievance, write to support@olbyte.com or use the in-app support option where available. Every reply to a rights request includes this contact information."
       ],
       "bullets": []
     },
     {
-      "id": "information-collected",
-      "heading": "2. Information we collect",
+      "id": "personal-data-collected",
+      "heading": "2. Itemised personal data we collect",
       "paragraphs": [
-        "We collect only the information needed to operate our websites and apps, respond to you, and keep services secure."
+        "We collect only the personal data needed to provide our websites, mobile apps, and services, respond to you, and keep services secure. Each category is linked to its specified purpose below:"
       ],
       "bullets": [
-        "Account and contact details such as your name, email address, phone number, or business details.",
-        "Business records and documents you enter into an Olbyte product.",
-        "Essential technical logs needed to operate, debug, and protect the service.",
-        "Optional website analytics data only if you explicitly accept analytics cookies."
+        "Account and identity details (name, email address, phone number, language preference, password hash, and date of birth where required for age verification): used to create and secure your account, verify eligibility (18+), and sign you in.",
+        "Business details (business/individual status, business name, address, country, tax details, logo, and verified phone number): used to configure your workspace and generate documents you request.",
+        "User-created business records and documents (records, entries, notes, contacts, and files you add): used solely to store, display, export, and operate the product features you use.",
+        "Payment and subscription status (plan, purchases, order/payment status — never full card numbers or UPI PINs): used to activate plans, process renewals, and meet tax/accounting laws.",
+        "Device, app, and security records (device model, OS/app version, time zone, app-integrity checks, push tokens, audit events, and IP address where needed): used to deliver notifications, prevent abuse, investigate unauthorised access, and fix errors (with PII scrubbed from error reports where identifiable).",
+        "Support communications and feedback (messages sent to support and product feedback): used to resolve issues and improve service reliability.",
+        "Optional website analytics data (pages visited and usage events on cookie-enabled Olbyte websites only): collected strictly after you explicitly click Accept in the cookie banner."
       ]
     },
     {
       "id": "how-we-use",
-      "heading": "3. How we use information",
+      "heading": "3. Purposes and lawful basis",
       "paragraphs": [
-        "We do not sell personal information and we do not show third-party ads inside our business products."
+        "We process personal data either with your free, specific, informed, and unambiguous consent (DPDP Act Section 6) or for certain legitimate uses permitted by law (Section 7), such as fulfilling a service you requested, complying with legal obligations, or protecting security.",
+        "We never sell your personal data and we never show third-party ads or conduct behavioural advertising inside our business products."
       ],
       "bullets": [
-        "Provide, maintain, and improve Olbyte products and support.",
-        "Send essential service alerts, reminders, and legal policy updates.",
-        "Detect abuse, prevent fraud, and maintain security.",
-        "Comply with applicable Indian laws."
+        "Run and maintain Olbyte websites, mobile apps, backups, and requested features.",
+        "Send essential service alerts, sign-in codes, reminders, billing notices, and legal policy updates.",
+        "Provide customer support and resolve complaints.",
+        "Protect service integrity, prevent fraud or misuse, and comply with applicable Indian laws."
       ]
     },
     {
-      "id": "security",
-      "heading": "4. Security and processors",
+      "id": "processors-and-transfers",
+      "heading": "4. Data Processors, sharing, and cross-border transfers",
       "paragraphs": [
-        "Data is encrypted in transit using industry-standard TLS. We work only with trusted infrastructure providers required to host, store, and deliver our services under confidentiality obligations."
+        "We share personal data only where necessary to operate the service or comply with law. Every Data Processor engaged by Olbyte works under a valid written contract requiring reasonable security safeguards and restricting use of data to Olbyte's instructions (DPDP Act Section 8(2) and Rule 6(1)(f)).",
+        "Some service providers may process or store data outside India. Any cross-border transfer complies with applicable Indian law, including any restrictions or orders issued by the Central Government under Section 16 of the DPDP Act and Rule 15 of the DPDP Rules, 2025.",
+        "If Olbyte or one of its products is acquired or transferred, the successor must honour this Privacy Policy and we will notify affected users before their personal data moves under the successor's control."
+      ],
+      "bullets": [
+        "Service providers (Data Processors) for cloud hosting and storage, encrypted backups, email and push notifications, error monitoring and security, optional AI processing, and payment processing.",
+        "Your authorised team members and recipients to whom you choose to share documents or links.",
+        "Government authorities, regulators, or courts when required by applicable law."
+      ]
+    },
+    {
+      "id": "security-and-breach",
+      "heading": "5. Security safeguards and personal data breaches",
+      "paragraphs": [
+        "We implement reasonable technical and organisational safeguards to prevent personal data breaches, including encryption in transit (TLS), encrypted backups, password hashing, access controls limiting internal access to authorised personnel, logging and monitoring for unauthorised access, and PII removal from error reports where identifiable.",
+        "In accordance with DPDP Rule 6(1)(e), we retain security logs and associated personal data needed to detect, investigate, and remediate unauthorised access for at least one year (12 months), unless a longer period is required by law.",
+        "If we become aware of a personal data breach affecting your data, we will notify each affected Data Principal without delay (describing the nature, extent, timing, likely consequences, our mitigation steps, protective steps you can take, and a contact point) and notify the Data Protection Board of India without delay, followed by a detailed report within 72 hours (Rule 7), alongside any separate CERT-In reporting duties.",
+        "No online service is completely free of risk. If you discover a security vulnerability, please report it privately to support@olbyte.com."
       ],
       "bullets": []
     },
     {
-      "id": "rights",
-      "heading": "5. Your rights and retention",
+      "id": "retention-and-erasure",
+      "heading": "6. Data retention and erasure",
       "paragraphs": [
-        "We retain your data only for as long as needed to provide the service, resolve disputes, or meet legal obligations."
+        "We erase personal data once the specified purpose is no longer served or when you withdraw consent (DPDP Act Section 8(7)), unless further retention is required by law or to resolve a complaint, dispute, or security investigation. Product addenda list exact retention periods for each product.",
+        "Where applicable for Seventh Schedule purposes or security monitoring under DPDP Rules 6(1)(e) and 8(3), relevant processing logs, traffic data, and associated personal data are retained for a minimum of one year before erasure, unless another law requires a longer period. Tax and payment records are retained as long as Indian tax laws require."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "rights-and-duties",
+      "heading": "7. Your rights and duties as a Data Principal",
+      "paragraphs": [
+        "Under Sections 11 to 14 of the DPDP Act, 2023, you have the following rights. You may withdraw optional consent with ease comparable to how you gave it (for example, through cookie settings, device OS permissions, or in-app controls). Withdrawing consent does not affect processing carried out before withdrawal, though some features may stop working.",
+        "To protect your account, we may ask you to verify your identity using reasonable identifiers (such as your registered email address, name, or workspace/business name) before fulfilling a request."
       ],
       "bullets": [
-        "Request access to or correction of your personal information.",
-        "Request export or permanent deletion of your account and data.",
-        "Withdraw optional cookie or notification consent at any time."
+        "Right to access (Section 11): request a summary of your personal data being processed, the processing activities, and the identities of Data Fiduciaries and Data Processors with whom it has been shared, along with a description of the data shared.",
+        "Right to correction, completion, updating, and erasure (Section 12): update details directly in product settings where available, or email support@olbyte.com to correct, complete, update, export, or permanently delete your personal data.",
+        "Right to withdraw consent (Section 6(4)): revoke optional cookie, notification, permission, or feature consent at any time using the same channel or by writing to support@olbyte.com.",
+        "Right to nominate (Section 14): nominate one or more individuals to exercise your rights in the event of death or incapacity by emailing support@olbyte.com with your registered account identifier and the nominee's details.",
+        "Data Principal duties (Section 15): when exercising your rights or using our services, provide authentic and verifiable information, do not impersonate another person, do not suppress material information, do not submit false or frivolous grievances, and comply with applicable Indian law."
       ]
     },
     {
-      "id": "changes",
-      "heading": "6. Policy updates",
+      "id": "children",
+      "heading": "8. Children and age eligibility",
       "paragraphs": [
-        "Material changes to this Privacy Policy bump the document version and trigger user alerts across affected Olbyte products."
+        "Olbyte business products and accounts are intended strictly for adults aged 18 years or older. We do not knowingly collect personal data from children under 18, and we do not engage in tracking, behavioural monitoring, or targeted advertising directed at children.",
+        "If you believe a child under 18 has created an account or submitted personal data without lawful authorization, please email support@olbyte.com so we can remove the data promptly."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "grievance-and-complaints",
+      "heading": "9. Grievance redressal and complaints",
+      "paragraphs": [
+        "If you have a concern, complaint, or request about your personal data, please contact us at support@olbyte.com (or via in-app support where available). Please include: your name, registered email address or business/account identifier (Rule 14(1)(b)), the product involved, what happened, and the outcome you are seeking.",
+        "We aim to acknowledge and resolve genuine grievances as soon as possible and within 30 days (one month) of receipt — meeting the timeline under India's IT (SPDI) Rules, 2011 during transition and well within the 90-day maximum under DPDP Rule 14(3). Where Indian law prescribes a shorter timeline, we follow it.",
+        "Under Section 13(3) of the DPDP Act, please use our internal grievance redressal channel first. If your complaint remains unresolved or you do not receive a satisfactory response, you have the right to lodge a complaint with the Data Protection Board of India (Rule 3(c)(iii)) once its digital complaint mechanism is available, as well as any other statutory remedy under Indian law."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "changes",
+      "heading": "10. Updates to this policy",
+      "paragraphs": [
+        "When we update this Privacy Policy, we increment its version number, update the effective date, and record a summary of changes in this centralized repository (https://policies.olbyte.com/#/core/privacy). For material changes, we notify affected users in-app or by email before the change takes effect."
       ],
       "bullets": []
     }

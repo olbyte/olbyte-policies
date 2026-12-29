@@ -1,36 +1,44 @@
 {
   "id": "core/cookies",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "effectiveDate": "2026-12-29",
   "locale": "en-IN",
   "title": "Olbyte Cookie Policy",
-  "subtitle": "How Olbyte websites use cookies and browser storage.",
-  "summaryOfChanges": "Initial centralized Cookie Policy for Olbyte websites.",
+  "subtitle": "How Olbyte websites use cookies and browser storage — and which product sites set no cookies.",
+  "summaryOfChanges": "Clarified scope to exclude zero-cookie product sites such as rateli.olbyte.com, added comparable-ease consent withdrawal note, and restored EN/HI/BN section parity.",
   "sections": [
     {
+      "id": "scope",
+      "heading": "1. Where this policy applies",
+      "paragraphs": [
+        "This Cookie Policy applies only to Olbyte™ websites that use cookies or browser storage (such as olbyte.com). Product websites that explicitly state they set no cookies and load no third-party scripts (such as rateli.olbyte.com) do not use analytics cookies or tracking scripts."
+      ],
+      "bullets": []
+    },
+    {
       "id": "what-we-use",
-      "heading": "1. What cookies and storage we use",
+      "heading": "2. What cookies and storage we use",
       "paragraphs": [
         "Cookies are small text files stored on your device. Some Olbyte sites also use browser storage (such as localStorage) solely to remember your preferences."
       ],
       "bullets": [
         "Essential storage: remembers whether you accepted or rejected optional analytics cookies and your chosen display language.",
-        "Optional analytics cookies: loaded only after you click Accept in the cookie banner."
+        "Optional analytics cookies: loaded only after you explicitly click Accept in the cookie banner."
       ]
     },
     {
       "id": "analytics",
-      "heading": "2. Optional analytics",
+      "heading": "3. Optional analytics",
       "paragraphs": [
-        "Where enabled and consented to, Olbyte websites use privacy-conscious analytics (such as Google Analytics 4) to understand pages visited and improve usability. No analytics cookies are set if you click Reject."
+        "Where enabled and consented to, Olbyte websites use privacy-conscious analytics (such as Google Analytics 4) to understand pages visited and improve usability. No analytics cookies are set and no analytics script loads if you click Reject."
       ],
       "bullets": []
     },
     {
       "id": "controls",
-      "heading": "3. Managing your choice",
+      "heading": "4. Managing and withdrawing consent",
       "paragraphs": [
-        "You can change your cookie preference anytime using the Cookie settings link in the website footer or by clearing your browser site data."
+        "You can change or withdraw your analytics cookie consent at any time with the same ease as giving it by using the Cookie settings link in the website footer or clearing your browser site data. For privacy questions, write to support@olbyte.com or see https://policies.olbyte.com/#/core/privacy."
       ],
       "bullets": []
     }

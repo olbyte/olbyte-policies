@@ -1,38 +1,60 @@
 {
   "id": "products/rateli/terms",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "effectiveDate": "2026-12-29",
   "locale": "en-IN",
   "title": "Rateli Additional Terms",
-  "subtitle": "Service-specific terms that apply alongside Olbyte's core Terms of Service.",
+  "subtitle": "Service-specific terms for Rateli that apply alongside Olbyte's core Terms of Service.",
   "parentDocument": "core/terms",
-  "summaryOfChanges": "Initial product-specific Terms addendum for Rateli.",
+  "summaryOfChanges": "Backported live rateli.olbyte.com terms (India/18+ eligibility, app store/website billing, price changes, failed payment grace, refunds, view-only expiry with 30/7/1-day reminders, 5-year quotation history, link expiry, AI credit terms) and restored EN/HI/BN parity.",
   "sections": [
     {
-      "id": "trial-and-billing",
-      "heading": "1. Free trial and subscriptions",
+      "id": "eligibility-and-india",
+      "heading": "1. Availability and team accounts",
       "paragraphs": [
-        "Rateli offers a 15-day free trial in India with no payment details required upfront. Continued use after the trial requires a monthly or yearly subscription purchased through Google Play.",
-        "Subscriptions auto-renew until canceled in Google Play. Exact prices and taxes are shown in the app before you confirm payment."
+        "Rateli is currently offered in India only. You must be 18 years or older to create an account, and each team member must use their own account via an invite link rather than sharing credentials."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "trial-and-subscriptions",
+      "heading": "2. Free trial, subscriptions, and payments",
+      "paragraphs": [
+        "A new business gets a 15-day free trial with no payment details required upfront. The app shows what the trial includes and any limits. Continued use after the trial requires a monthly or yearly subscription.",
+        "Subscriptions auto-renew at the end of each billing period until you cancel in the same place you subscribed."
       ],
       "bullets": [
-        "If you do not subscribe after the trial, existing quotations remain viewable and exportable before scheduled deletion (after 90 days with prior notice).",
-        "Rateli is currently available for use in India only."
+        "Payments are processed through the app store where you installed Rateli (such as Google Play) or on our website where offered. Exact prices and applicable taxes are shown before payment.",
+        "If a price changes, the new price applies from your next renewal, and we notify you beforehand.",
+        "Promotional or early-business offers follow the conditions displayed with them in the app.",
+        "If a renewal payment fails, you receive a grace period (shown in the app) before the business becomes view only.",
+        "We do not refund a billing period that has already started unless required by law. App-store purchases are also subject to the store's refund rules."
       ]
     },
     {
-      "id": "quotations-responsibility",
-      "heading": "2. Quotations and tax accuracy",
+      "id": "after-plan-ends",
+      "heading": "3. When a trial or plan ends",
       "paragraphs": [
-        "Rateli helps calculate CGST, SGST, and IGST and format quotations, but you remain responsible for reviewing prices, HSN codes, tax rates, and terms before sharing a quotation with customers. Rateli is not accounting or billing software."
+        "If your trial or subscription ends and is not renewed, the business becomes view only: you and your team can still view and share existing items, and the Owner can export data, but nothing new can be created or edited.",
+        "Your business data is kept for 90 days before scheduled deletion, with reminders sent to the Owner 30, 7, and 1 day before deletion. Subscribe before then to continue where you left off."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "quotations-and-tax",
+      "heading": "4. Quotations, tax accuracy, and shared links",
+      "paragraphs": [
+        "Rateli calculates prices and taxes (CGST, SGST, IGST) from what you enter and formats quotations, but it does not provide tax, legal, or accounting advice and is not accounting or billing software. Always review prices, HSN codes, tax rates, and terms before sharing a quotation.",
+        "Quotations remain accessible in the app for your plan's quotation history and are automatically deleted 5 years after creation (export anything needed longer; older quotations beyond plan history may be requested from support@olbyte.com before deletion). Anyone with a quotation link can open it until the day after its Valid until date, so send links only to intended recipients. Add customer details only when you have the lawful right to use them."
       ],
       "bullets": []
     },
     {
       "id": "ai-assistant",
-      "heading": "3. AI Assistant (Beta)",
+      "heading": "5. AI Assistant (Beta) and credits",
       "paragraphs": [
-        "The AI Assistant feature is currently in Beta and uses AI credits. It drafts quotations from uploaded images, PDFs, spreadsheets, or messages. Always review drafted items and prices before sending to customers."
+        "The AI Assistant is optional, currently in Beta, and drafts quotations from uploaded images, PDFs, spreadsheets, or messages. Always review drafted items and prices before sending to customers.",
+        "The Assistant uses AI credits (balances and expiry are shown in the app). AI credits are not money: they cannot be transferred to another user or exchanged for cash, and a refund reverses any unused credits."
       ],
       "bullets": []
     }

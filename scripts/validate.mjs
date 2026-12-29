@@ -49,6 +49,7 @@ if (manifest) {
       if (typeof meta.requiresReaccept !== 'boolean') fail(`${docId}: requiresReaccept must be boolean`)
       if (!meta.summary || typeof meta.summary !== 'string') fail(`${docId}: summary is required`)
 
+      const sectionIdsByLocale = {}
       for (const locale of manifest.supportedLocales || []) {
         const docPath = meta.locales?.[locale]
         if (!docPath) {
@@ -75,6 +76,19 @@ if (manifest) {
             if (!sec.heading) fail(`${rel}: sections[${idx}] missing heading`)
             if (!Array.isArray(sec.paragraphs)) fail(`${rel}: sections[${idx}] paragraphs must be an array`)
           })
+          sectionIdsByLocale[locale] = doc.sections.map((sec) => sec.id)
+        }
+      }
+
+      const defaultLocale = manifest.defaultLocale || 'en'
+      const baseline = sectionIdsByLocale[defaultLocale]
+      if (baseline) {
+        const baselineKey = baseline.join(',')
+        for (const [locale, ids] of Object.entries(sectionIdsByLocale)) {
+          if (locale === defaultLocale) continue
+          if (ids.join(',') !== baselineKey) {
+            fail(`${docId} (${locale}): section IDs [${ids.join(', ')}] do not match ${defaultLocale} [${baseline.join(', ')}]`)
+          }
         }
       }
     }

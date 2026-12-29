@@ -1,42 +1,95 @@
 {
   "id": "products/rateli/privacy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "effectiveDate": "2026-12-29",
   "locale": "en-IN",
   "title": "Rateli Privacy Addendum",
-  "subtitle": "Additional privacy details for Rateli alongside Olbyte's core Privacy Policy.",
+  "subtitle": "Product-specific privacy details for the Rateli app and rateli.olbyte.com alongside Olbyte's core Privacy Policy.",
   "parentDocument": "core/privacy",
-  "summaryOfChanges": "Initial product-specific Privacy addendum for Rateli.",
+  "summaryOfChanges": "Backported all live rateli.olbyte.com privacy disclosures (itemised Rateli data & Google API Limited Use, customer data & shared link details, AI non-training & file deletion, exact retention schedule updated to 1-year security logs per DPDP Rule 6(1)(e), support consent legal exception, delete-account nuances, zero-cookie site) and restored EN/HI/BN parity.",
   "sections": [
     {
-      "id": "shared-links",
-      "heading": "1. Shared quotation links",
+      "id": "rateli-data-collected",
+      "heading": "1. Personal data specific to Rateli",
       "paragraphs": [
-        "When you share a quotation link with a customer (for example via WhatsApp), anyone with that link can view that specific quotation and send a response (Accept, Ask for a change, or Request a call). You receive notifications when the link is opened or answered."
+        "In addition to Olbyte's core Privacy Policy (https://policies.olbyte.com/#/core/privacy), Rateli collects the following itemised data strictly to create, share, and follow up quotations:"
+      ],
+      "bullets": [
+        "Account details: name, email address, date of birth (18+ eligibility), language preference, and password stored as a secure hash.",
+        "Google sign-in: if you choose it, your name, email address, and Google account ID solely to sign you in. Our use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.",
+        "Business profile: individual/business status, name, address, country, tax/GST details, logo, and verified phone number shown on your quotations.",
+        "Work records: your catalog, quotations, leads, contacts, notes, follow-ups, and report totals.",
+        "Location (on demand only): only when you tap to add a place to a lead, the position and its address. Rateli does not track your background location.",
+        "Contacts, photos, and files (selected only): only the specific contact, photo, or file you pick. Rateli never copies your full contact list or photo gallery.",
+        "AI Assistant inputs: text, images, PDFs, spreadsheets, or messages you choose to send, and the drafted replies (see Section 3).",
+        "Customer link replies: when a customer responds via a quotation link, the name, message, and any phone number or call time they provide.",
+        "Phone and app details: device model, OS/app version, time zone, app-integrity checks, push notification token, support messages, feedback, payment/plan status (never full card numbers or UPI PINs), and security/audit logs with IP address where needed."
+      ]
+    },
+    {
+      "id": "customers-and-shared-links",
+      "heading": "2. Your customers' details and shared quotation links",
+      "paragraphs": [
+        "The names, phone numbers, addresses, and other details of customers and leads you add belong to your business. You decide why to keep them and are responsible for having a lawful basis to use them; Rateli processes them solely for your business.",
+        "If you are a customer of a business that uses Rateli and have a question about your personal data, please contact that business first. If you write to us, we may forward your request to that business.",
+        "When you share a quotation link (for example via WhatsApp), anyone with that link can view only that quotation until the day after its Valid until date and submit a response (Accept, Ask for a change, or Request a call). Where included in your plan, you receive a notification when the link is first opened or answered."
       ],
       "bullets": []
     },
     {
-      "id": "ai-masking",
-      "heading": "2. AI Assistant privacy masking",
+      "id": "ai-assistant-privacy",
+      "heading": "3. AI Assistant privacy (Beta)",
       "paragraphs": [
-        "Before sending text to the AI Assistant to draft a quotation, Rateli automatically masks detected phone numbers, email addresses, and GST numbers."
+        "The AI Assistant is optional and currently in Beta. Before sending content to the AI service to answer or draft a quotation, Rateli automatically masks detected phone numbers, email addresses, GST/tax numbers, and similar identifiers."
       ],
-      "bullets": []
+      "bullets": [
+        "Automated masking can occasionally miss details — always review what is shown before sending.",
+        "We request AI service providers that do not use your submitted content to train their models.",
+        "Rateli does not keep your original uploaded file after it has been read.",
+        "AI outputs can be inaccurate. Nothing is saved to a quotation or your price list until you confirm it."
+      ]
+    },
+    {
+      "id": "retention-schedule",
+      "heading": "4. Rateli data retention schedule",
+      "paragraphs": [
+        "In addition to the legal-hold and dispute exceptions in the core Privacy Policy, Rateli retains and erases data on the following schedule. Security record retention is set to at least 12 months to satisfy DPDP Rule 6(1)(e):"
+      ],
+      "bullets": [
+        "Quotations: automatically deleted 5 years after creation (older quotations outside your plan's visible history can be requested by the Owner before expiry).",
+        "Leads, contacts, catalog, support messages, and feedback: kept while the business workspace is open; quick draft lead notes are cleared automatically after inactivity.",
+        "AI Assistant chats: deleted 30 days after the last change.",
+        "Export files: deleted after 7 days.",
+        "Closed business or expired plan: deleted 90 days after closing/expiry; encrypted backup copies expire within approximately 90 days thereafter.",
+        "Personal sign-in record (name, email, date of birth, sign-in history): kept until you request deletion — closing the business alone does not delete it, so email support@olbyte.com.",
+        "Payment records: kept as long as Indian tax laws require.",
+        "Security and audit records: retained for at least 12 months (1 year) per DPDP Rule 6(1)(e), then erased unless required longer by law or investigation. A brief record that a business was closed/deleted (business name and date) is kept for audit integrity."
+      ]
     },
     {
       "id": "support-access",
-      "heading": "3. Support access consent",
+      "heading": "5. Support access consent",
       "paragraphs": [
-        "Rateli support staff cannot view your account data unless you grant explicit, temporary 24-hour read-only consent inside the app."
+        "Rateli support staff cannot view your business workspace data (quotations, leads, catalog, settings) unless the Owner grants explicit, temporary 24-hour read-only consent inside the app (which the Owner can revoke earlier). Support cannot change, send, or delete your data under this access.",
+        "The only exception is where access is strictly required by law or necessary to stop serious misuse or security threats."
       ],
       "bullets": []
     },
     {
       "id": "export-and-deletion",
-      "heading": "4. Export and account deletion",
+      "heading": "6. Export, account deletion, and security details",
       "paragraphs": [
-        "You can export your data or permanently delete your account directly from the app or by following the instructions at rateli.olbyte.com/en/delete-account."
+        "The Owner can export data from Settings > Export & import > Export all data (quotations older than your plan's history are excluded from the self-serve file and may be requested via support@olbyte.com). You can also withdraw optional device permissions (location, contacts, notifications) anytime in your phone's settings.",
+        "The Owner can close the business from Settings > Delete account (confirmed via a 6-digit emailed code), which signs out the team and preserves data for 90 days in case you restore it. To delete your personal sign-in record or request deletion without app access, email support@olbyte.com from your sign-in email. Quotations and leads created by a departing team member remain with the business.",
+        "Full deletion steps are published at https://rateli.olbyte.com/en/delete-account and Rateli security practices at https://rateli.olbyte.com/en/security."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "zero-cookie-website",
+      "heading": "7. Zero-cookie product website",
+      "paragraphs": [
+        "The Rateli website (rateli.olbyte.com) sets no cookies and loads no third-party scripts or trackers, so Olbyte's Cookie Policy does not apply to it."
       ],
       "bullets": []
     }
