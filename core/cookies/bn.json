@@ -1,0 +1,31 @@
+{
+  "id": "core/cookies",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-29",
+  "locale": "bn-IN",
+  "title": "Olbyte কুকি নীতি",
+  "subtitle": "Olbyte ওয়েবসাইট কীভাবে কুকিজ ও ব্রাউজার স্টোরেজ ব্যবহার করে।",
+  "summaryOfChanges": "Olbyte ওয়েবসাইটের জন্য প্রাথমিক কেন্দ্রীয় কুকি নীতি।",
+  "sections": [
+    {
+      "id": "what-we-use",
+      "heading": "১. কুকিজ ও স্টোরেজের ব্যবহার",
+      "paragraphs": [
+        "আপনার কুকি পছন্দ ও ভাষা মনে রাখতে আমরা প্রয়োজনীয় ব্রাউজার স্টোরেজ ব্যবহার করি। ঐচ্ছিক অ্যানালিটিক্স কুকিজ শুধু আপনার সম্মতিতে লোড হয়।"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "controls",
+      "heading": "২. পছন্দ পরিবর্তন করুন",
+      "paragraphs": [
+        "ওয়েবসাইটের ফুটারে থাকা কুকি সেটিংস লিঙ্ক থেকে যেকোনো সময় আপনার পছন্দ পরিবর্তন করতে পারেন।"
+      ],
+      "bullets": []
+    }
+  ],
+  "contact": {
+    "email": "support@olbyte.com",
+    "location": "Bongaon, West Bengal, India"
+  }
+}

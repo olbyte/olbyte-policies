@@ -1,0 +1,48 @@
+{
+  "id": "products/rateli/privacy",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-29",
+  "locale": "en-IN",
+  "title": "Rateli Privacy Addendum",
+  "subtitle": "Additional privacy details for Rateli alongside Olbyte's core Privacy Policy.",
+  "parentDocument": "core/privacy",
+  "summaryOfChanges": "Initial product-specific Privacy addendum for Rateli.",
+  "sections": [
+    {
+      "id": "shared-links",
+      "heading": "1. Shared quotation links",
+      "paragraphs": [
+        "When you share a quotation link with a customer (for example via WhatsApp), anyone with that link can view that specific quotation and send a response (Accept, Ask for a change, or Request a call). You receive notifications when the link is opened or answered."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ai-masking",
+      "heading": "2. AI Assistant privacy masking",
+      "paragraphs": [
+        "Before sending text to the AI Assistant to draft a quotation, Rateli automatically masks detected phone numbers, email addresses, and GST numbers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "support-access",
+      "heading": "3. Support access consent",
+      "paragraphs": [
+        "Rateli support staff cannot view your account data unless you grant explicit, temporary 24-hour read-only consent inside the app."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "export-and-deletion",
+      "heading": "4. Export and account deletion",
+      "paragraphs": [
+        "You can export your data or permanently delete your account directly from the app or by following the instructions at rateli.olbyte.com/en/delete-account."
+      ],
+      "bullets": []
+    }
+  ],
+  "contact": {
+    "email": "support@olbyte.com",
+    "location": "Bongaon, West Bengal, India"
+  }
+}

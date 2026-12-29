@@ -1,0 +1,15 @@
+{
+  "name": "olbyte-policies",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Centralized, versioned legal policies (Terms, Privacy, Cookies, and product-specific addenda) for Olbyte™.",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "notify:dry": "DRY_RUN=true node scripts/notify.mjs",
+    "notify": "node scripts/notify.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

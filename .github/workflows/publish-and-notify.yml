@@ -1,0 +1,45 @@
+name: Publish and notify policy updates
+
+on:
+  push:
+    branches: [main, develop]
+    paths:
+      - 'manifest.json'
+      - 'core/**'
+      - 'products/**'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Log webhooks without sending live HTTP requests'
+        type: boolean
+        default: true
+      base_ref:
+        description: 'Git ref to diff manifest.json against'
+        type: string
+        default: 'HEAD~1'
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout with history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate policies
+        run: npm run validate
+
+      - name: Trigger signed webhook alerts for version-bumped policies
+        env:
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          BASE_REF: ${{ inputs.base_ref || 'HEAD~1' }}
+          POLICIES_BASE_URL: ${{ vars.POLICIES_BASE_URL || 'https://policies.olbyte.com' }}
+          LEGAL_WEBHOOK_ENDPOINTS: ${{ secrets.LEGAL_WEBHOOK_ENDPOINTS }}
+          LEGAL_WEBHOOK_SECRET: ${{ secrets.LEGAL_WEBHOOK_SECRET }}
+        run: npm run notify

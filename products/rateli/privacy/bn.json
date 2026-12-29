@@ -1,0 +1,40 @@
+{
+  "id": "products/rateli/privacy",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-29",
+  "locale": "bn-IN",
+  "title": "Rateli গোপনীয়তা সংযোজনী",
+  "subtitle": "Olbyte-এর মূল গোপনীয়তা নীতির সাথে Rateli-র অতিরিক্ত গোপনীয়তা তথ্য।",
+  "parentDocument": "core/privacy",
+  "summaryOfChanges": "Rateli-র জন্য প্রাথমিক গোপনীয়তা সংযোজনী।",
+  "sections": [
+    {
+      "id": "shared-links",
+      "heading": "১. শেয়ার করা কোটেশন লিঙ্ক",
+      "paragraphs": [
+        "আপনি কোনো কাস্টমারকে কোটেশন লিঙ্ক পাঠালে, লিঙ্ক থাকা ব্যক্তি সেই কোটেশন দেখতে ও উত্তর পাঠাতে পারবেন।"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ai-masking",
+      "heading": "২. AI অ্যাসিস্ট্যান্ট প্রাইভেসি মাস্কিং",
+      "paragraphs": [
+        "AI প্রসেসিংয়ের আগে Rateli শনাক্তকৃত ফোন নম্বর, ইমেইল ও GST নম্বর স্বয়ংক্রিয়ভাবে মাস্ক করে দেয়।"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "support-access",
+      "heading": "৩. সাপোর্ট অ্যাক্সেস সম্মতি",
+      "paragraphs": [
+        "আপনার স্পষ্ট ২৪ ঘণ্টার রিড-অনলি সম্মতি ছাড়া Rateli সাপোর্ট টিম আপনার অ্যাকাউন্ট ডেটা দেখতে পারবে না।"
+      ],
+      "bullets": []
+    }
+  ],
+  "contact": {
+    "email": "support@olbyte.com",
+    "location": "Bongaon, West Bengal, India"
+  }
+}

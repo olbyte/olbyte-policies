@@ -1,0 +1,44 @@
+{
+  "id": "products/rateli/terms",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-29",
+  "locale": "en-IN",
+  "title": "Rateli Additional Terms",
+  "subtitle": "Service-specific terms that apply alongside Olbyte's core Terms of Service.",
+  "parentDocument": "core/terms",
+  "summaryOfChanges": "Initial product-specific Terms addendum for Rateli.",
+  "sections": [
+    {
+      "id": "trial-and-billing",
+      "heading": "1. Free trial and subscriptions",
+      "paragraphs": [
+        "Rateli offers a 15-day free trial in India with no payment details required upfront. Continued use after the trial requires a monthly or yearly subscription purchased through Google Play.",
+        "Subscriptions auto-renew until canceled in Google Play. Exact prices and taxes are shown in the app before you confirm payment."
+      ],
+      "bullets": [
+        "If you do not subscribe after the trial, existing quotations remain viewable and exportable before scheduled deletion (after 90 days with prior notice).",
+        "Rateli is currently available for use in India only."
+      ]
+    },
+    {
+      "id": "quotations-responsibility",
+      "heading": "2. Quotations and tax accuracy",
+      "paragraphs": [
+        "Rateli helps calculate CGST, SGST, and IGST and format quotations, but you remain responsible for reviewing prices, HSN codes, tax rates, and terms before sharing a quotation with customers. Rateli is not accounting or billing software."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ai-assistant",
+      "heading": "3. AI Assistant (Beta)",
+      "paragraphs": [
+        "The AI Assistant feature is currently in Beta and uses AI credits. It drafts quotations from uploaded images, PDFs, spreadsheets, or messages. Always review drafted items and prices before sending to customers."
+      ],
+      "bullets": []
+    }
+  ],
+  "contact": {
+    "email": "support@olbyte.com",
+    "location": "Bongaon, West Bengal, India"
+  }
+}

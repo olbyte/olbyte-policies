@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://policies.olbyte.com/schemas/manifest.schema.json",
+  "title": "Olbyte Policies Manifest",
+  "type": "object",
+  "required": ["schemaVersion", "organization", "updatedAt", "defaultLocale", "supportedLocales", "documents"],
+  "properties": {
+    "schemaVersion": { "type": "integer", "const": 1 },
+    "organization": {
+      "type": "object",
+      "required": ["name", "legalName", "email", "location", "udyamRegistration"],
+      "properties": {
+        "name": { "type": "string" },
+        "legalName": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "location": { "type": "string" },
+        "udyamRegistration": { "type": "string" },
+        "website": { "type": "string", "format": "uri" }
+      }
+    },
+    "updatedAt": { "type": "string" },
+    "defaultLocale": { "type": "string" },
+    "supportedLocales": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "documents": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["version", "effectiveDate", "scope", "appliesTo", "materialChange", "requiresReaccept", "summary", "locales"],
+        "properties": {
+          "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+          "effectiveDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "scope": { "type": "string", "enum": ["core", "product"] },
+          "appliesTo": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "materialChange": { "type": "boolean" },
+          "requiresReaccept": { "type": "boolean" },
+          "summary": { "type": "string", "minLength": 1 },
+          "locales": {
+            "type": "object",
+            "additionalProperties": { "type": "string", "pattern": "^/.*\\.json$" }
+          }
+        }
+      }
+    }
+  }
+}

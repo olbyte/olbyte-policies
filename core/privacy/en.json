@@ -1,0 +1,78 @@
+{
+  "id": "core/privacy",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-29",
+  "locale": "en-IN",
+  "title": "Olbyte Privacy Policy",
+  "subtitle": "How Olbyte collects, uses, protects, and deletes information across our websites and products.",
+  "summaryOfChanges": "Initial centralized Privacy Policy aligned with Indian data protection practices.",
+  "sections": [
+    {
+      "id": "controller",
+      "heading": "1. Data controller",
+      "paragraphs": [
+        "The data controller responsible for personal information under this policy is Olbyte™, located at Bongaon, West Bengal, India (Udyam Registration: UDYAM-WB-14-0279180).",
+        "For privacy requests, corrections, or deletion, email support@olbyte.com."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "information-collected",
+      "heading": "2. Information we collect",
+      "paragraphs": [
+        "We collect only the information needed to operate our websites and apps, respond to you, and keep services secure."
+      ],
+      "bullets": [
+        "Account and contact details such as your name, email address, phone number, or business details.",
+        "Business records and documents you enter into an Olbyte product.",
+        "Essential technical logs needed to operate, debug, and protect the service.",
+        "Optional website analytics data only if you explicitly accept analytics cookies."
+      ]
+    },
+    {
+      "id": "how-we-use",
+      "heading": "3. How we use information",
+      "paragraphs": [
+        "We do not sell personal information and we do not show third-party ads inside our business products."
+      ],
+      "bullets": [
+        "Provide, maintain, and improve Olbyte products and support.",
+        "Send essential service alerts, reminders, and legal policy updates.",
+        "Detect abuse, prevent fraud, and maintain security.",
+        "Comply with applicable Indian laws."
+      ]
+    },
+    {
+      "id": "security",
+      "heading": "4. Security and processors",
+      "paragraphs": [
+        "Data is encrypted in transit using industry-standard TLS. We work only with trusted infrastructure providers required to host, store, and deliver our services under confidentiality obligations."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "rights",
+      "heading": "5. Your rights and retention",
+      "paragraphs": [
+        "We retain your data only for as long as needed to provide the service, resolve disputes, or meet legal obligations."
+      ],
+      "bullets": [
+        "Request access to or correction of your personal information.",
+        "Request export or permanent deletion of your account and data.",
+        "Withdraw optional cookie or notification consent at any time."
+      ]
+    },
+    {
+      "id": "changes",
+      "heading": "6. Policy updates",
+      "paragraphs": [
+        "Material changes to this Privacy Policy bump the document version and trigger user alerts across affected Olbyte products."
+      ],
+      "bullets": []
+    }
+  ],
+  "contact": {
+    "email": "support@olbyte.com",
+    "location": "Bongaon, West Bengal, India"
+  }
+}

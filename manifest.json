@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "organization": {
+    "name": "Olbyte™",
+    "legalName": "Olbyte",
+    "email": "support@olbyte.com",
+    "location": "Bongaon, West Bengal, India",
+    "udyamRegistration": "UDYAM-WB-14-0279180",
+    "website": "https://olbyte.com"
+  },
+  "updatedAt": "2026-12-29T00:00:00Z",
+  "defaultLocale": "en",
+  "supportedLocales": ["en", "hi", "bn"],
+  "documents": {
+    "core/terms": {
+      "version": "1.0.0",
+      "effectiveDate": "2026-12-29",
+      "scope": "core",
+      "appliesTo": ["all"],
+      "materialChange": false,
+      "requiresReaccept": false,
+      "summary": "Initial centralized Olbyte Terms of Service applicable across all websites and products.",
+      "locales": {
+        "en": "/core/terms/en.json",
+        "hi": "/core/terms/hi.json",
+        "bn": "/core/terms/bn.json"
+      }
+    },
+    "core/privacy": {
+      "version": "1.0.0",
+      "effectiveDate": "2026-12-29",
+      "scope": "core",
+      "appliesTo": ["all"],
+      "materialChange": false,
+      "requiresReaccept": false,
+      "summary": "Initial centralized Olbyte Privacy Policy aligned with Indian data protection practices.",
+      "locales": {
+        "en": "/core/privacy/en.json",
+        "hi": "/core/privacy/hi.json",
+        "bn": "/core/privacy/bn.json"
+      }
+    },
+    "core/cookies": {
+      "version": "1.0.0",
+      "effectiveDate": "2026-12-29",
+      "scope": "core",
+      "appliesTo": ["all"],
+      "materialChange": false,
+      "requiresReaccept": false,
+      "summary": "Initial centralized Cookie Policy for Olbyte web properties.",
+      "locales": {
+        "en": "/core/cookies/en.json",
+        "hi": "/core/cookies/hi.json",
+        "bn": "/core/cookies/bn.json"
+      }
+    },
+    "products/rateli/terms": {
+      "version": "1.0.0",
+      "effectiveDate": "2026-12-29",
+      "scope": "product",
+      "appliesTo": ["rateli"],
+      "materialChange": false,
+      "requiresReaccept": false,
+      "summary": "Product-specific Terms addendum for Rateli (free trial, subscriptions, Google Play billing, AI Assistant Beta).",
+      "locales": {
+        "en": "/products/rateli/terms/en.json",
+        "hi": "/products/rateli/terms/hi.json",
+        "bn": "/products/rateli/terms/bn.json"
+      }
+    },
+    "products/rateli/privacy": {
+      "version": "1.0.0",
+      "effectiveDate": "2026-12-29",
+      "scope": "product",
+      "appliesTo": ["rateli"],
+      "materialChange": false,
+      "requiresReaccept": false,
+      "summary": "Product-specific Privacy addendum for Rateli (quotation sharing, AI masking, support consent, account deletion).",
+      "locales": {
+        "en": "/products/rateli/privacy/en.json",
+        "hi": "/products/rateli/privacy/hi.json",
+        "bn": "/products/rateli/privacy/bn.json"
+      }
+    }
+  }
+}

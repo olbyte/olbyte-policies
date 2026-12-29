@@ -1,0 +1,42 @@
+{
+  "id": "core/cookies",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-29",
+  "locale": "en-IN",
+  "title": "Olbyte Cookie Policy",
+  "subtitle": "How Olbyte websites use cookies and browser storage.",
+  "summaryOfChanges": "Initial centralized Cookie Policy for Olbyte websites.",
+  "sections": [
+    {
+      "id": "what-we-use",
+      "heading": "1. What cookies and storage we use",
+      "paragraphs": [
+        "Cookies are small text files stored on your device. Some Olbyte sites also use browser storage (such as localStorage) solely to remember your preferences."
+      ],
+      "bullets": [
+        "Essential storage: remembers whether you accepted or rejected optional analytics cookies and your chosen display language.",
+        "Optional analytics cookies: loaded only after you click Accept in the cookie banner."
+      ]
+    },
+    {
+      "id": "analytics",
+      "heading": "2. Optional analytics",
+      "paragraphs": [
+        "Where enabled and consented to, Olbyte websites use privacy-conscious analytics (such as Google Analytics 4) to understand pages visited and improve usability. No analytics cookies are set if you click Reject."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "controls",
+      "heading": "3. Managing your choice",
+      "paragraphs": [
+        "You can change your cookie preference anytime using the Cookie settings link in the website footer or by clearing your browser site data."
+      ],
+      "bullets": []
+    }
+  ],
+  "contact": {
+    "email": "support@olbyte.com",
+    "location": "Bongaon, West Bengal, India"
+  }
+}

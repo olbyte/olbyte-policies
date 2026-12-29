@@ -1,0 +1,69 @@
+{
+  "id": "core/terms",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-29",
+  "locale": "en-IN",
+  "title": "Olbyte Terms of Service",
+  "subtitle": "Centralized terms applicable across Olbyte websites, mobile apps, and services.",
+  "summaryOfChanges": "Initial centralized Terms of Service for Olbyte.",
+  "sections": [
+    {
+      "id": "overview",
+      "heading": "1. Overview",
+      "paragraphs": [
+        "These Terms of Service govern your access to and use of websites, mobile applications, and software provided by Olbyte™ (\"Olbyte\", \"we\", \"us\"), an MSME-registered business located in Bongaon, West Bengal, India (Udyam Registration: UDYAM-WB-14-0279180).",
+        "Some products include short product-specific additional terms (for example, trial periods, subscriptions, or Beta features). If a product-specific term conflicts with these general terms, the product-specific term applies for that product."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "acceptable-use",
+      "heading": "2. Acceptable use",
+      "paragraphs": [
+        "You agree to use Olbyte services lawfully and respectfully."
+      ],
+      "bullets": [
+        "Do not misuse, probe, disrupt, or attempt unauthorized access to our systems or other users' accounts.",
+        "Do not use our services to transmit unlawful, fraudulent, or harmful content.",
+        "Keep your login credentials and device access secure."
+      ]
+    },
+    {
+      "id": "content-ownership",
+      "heading": "3. Your data and our software",
+      "paragraphs": [
+        "You retain ownership of the business records, customer entries, and documents you upload or create using Olbyte products. You grant Olbyte only the limited permission needed to store, process, display, and back up your content so the service functions properly.",
+        "All Olbyte software, branding, trademarks, and designs remain the property of Olbyte™."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "availability",
+      "heading": "4. Service updates and availability",
+      "paragraphs": [
+        "We work to keep our services reliable and accurate, but software may occasionally experience maintenance windows, outages, or updates. Beta or early-release features are provided on an \"as-is\" basis and may evolve over time."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "changes",
+      "heading": "5. Changes to these terms",
+      "paragraphs": [
+        "When we update these terms, we increment the version number in this centralized repository and update the effective date. For material changes, we notify affected users through in-app notices, push notifications, or email before or when the change takes effect."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "governing-law",
+      "heading": "6. Governing law and contact",
+      "paragraphs": [
+        "These terms are governed by the laws of India. For questions regarding these terms, contact us at support@olbyte.com."
+      ],
+      "bullets": []
+    }
+  ],
+  "contact": {
+    "email": "support@olbyte.com",
+    "location": "Bongaon, West Bengal, India"
+  }
+}

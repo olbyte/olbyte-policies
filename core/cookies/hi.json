@@ -1,0 +1,31 @@
+{
+  "id": "core/cookies",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-29",
+  "locale": "hi-IN",
+  "title": "Olbyte कुकी नीति",
+  "subtitle": "Olbyte वेबसाइटें कुकीज़ और ब्राउज़र स्टोरेज का उपयोग कैसे करती हैं।",
+  "summaryOfChanges": "Olbyte वेबसाइटों के लिए प्रारंभिक केंद्रीकृत कुकी नीति।",
+  "sections": [
+    {
+      "id": "what-we-use",
+      "heading": "1. कुकीज़ और स्टोरेज का उपयोग",
+      "paragraphs": [
+        "हम आपकी कुकी पसंद और भाषा याद रखने के लिए आवश्यक ब्राउज़र स्टोरेज का उपयोग करते हैं। वैकल्पिक एनालिटिक्स कुकीज़ केवल आपकी अनुमति से लोड होती हैं।"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "controls",
+      "heading": "2. अपनी पसंद बदलें",
+      "paragraphs": [
+        "आप वेबसाइट के फुटर में दिए गए कुकी सेटिंग्स लिंक से कभी भी अपनी पसंद बदल सकते हैं।"
+      ],
+      "bullets": []
+    }
+  ],
+  "contact": {
+    "email": "support@olbyte.com",
+    "location": "Bongaon, West Bengal, India"
+  }
+}
