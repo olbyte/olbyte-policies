@@ -16,7 +16,7 @@
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles.css?v=1.1.2" />
   </head>
   <body>
     <a class="skip-link" href="#content">Skip to content</a>
@@ -93,12 +93,57 @@
 
         <footer class="footer">
           <div class="footer__inner">
-            <p id="footerCopy">© 2026 Olbyte™ · Bongaon, West Bengal, India</p>
-            <div class="footer__links">
-              <a href="#/core/privacy" data-i18n="tabPrivacy">Privacy Policy</a>
-              <a href="#/core/terms" data-i18n="tabTerms">Terms of Service</a>
-              <a href="#/products" data-i18n="tabProducts">Product Terms</a>
-              <a href="mailto:support@olbyte.com">support@olbyte.com</a>
+            <div class="footer__grid">
+              <div class="footer__brand">
+                <a class="footer__brand-link" href="#/">
+                  <img
+                    src="./assets/olbyte-logo.png"
+                    alt="Olbyte"
+                    class="footer__logo"
+                    width="28"
+                    height="28"
+                  />
+                  <span class="footer__brand-text">
+                    <strong>Olbyte<sup class="tm">™</sup></strong>
+                    <span data-i18n="brandSub">Privacy &amp; Terms</span>
+                  </span>
+                </a>
+                <p class="footer__tagline" data-i18n="footerTagline">
+                  Centralized, versioned policies across Olbyte websites and mobile apps.
+                </p>
+              </div>
+
+              <div class="footer__col">
+                <h2 class="footer__heading" data-i18n="footerCoreHeading">Core Policies</h2>
+                <ul class="footer__list">
+                  <li><a href="#/core/privacy" data-i18n="tabPrivacy">Privacy Policy</a></li>
+                  <li><a href="#/core/terms" data-i18n="tabTerms">Terms of Service</a></li>
+                  <li><a href="#/core/cookies" data-i18n="footerCookiesLabel">Cookie Policy</a></li>
+                </ul>
+              </div>
+
+              <div class="footer__col">
+                <h2 class="footer__heading" data-i18n="tabProducts">Product Terms</h2>
+                <ul class="footer__list">
+                  <li><a href="#/products" data-i18n="footerAllProducts">All Product Terms</a></li>
+                  <li><a href="#/products/rateli/privacy" data-i18n="footerRateliPrivacy">Rateli Privacy</a></li>
+                  <li><a href="#/products/rateli/terms" data-i18n="footerRateliTerms">Rateli Terms</a></li>
+                </ul>
+              </div>
+
+              <div class="footer__col">
+                <h2 class="footer__heading" data-i18n="footerContactHeading">Contact &amp; Resources</h2>
+                <ul class="footer__list">
+                  <li><a href="mailto:support@olbyte.com">support@olbyte.com</a></li>
+                  <li><a href="https://olbyte.com" target="_blank" rel="noopener">olbyte.com <span aria-hidden="true">↗</span></a></li>
+                  <li><a href="./manifest.json" target="_blank" rel="noopener">manifest.json <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="footer__bottom">
+              <p id="footerCopy">© 2026 Olbyte™ · Bongaon, West Bengal, India</p>
+              <span id="footerUdyam" class="footer__udyam mono">Udyam: UDYAM-WB-14-0279180</span>
             </div>
           </div>
         </footer>
@@ -107,6 +152,6 @@
 
     <div class="backdrop" id="navBackdrop" hidden></div>
 
-    <script type="module" src="./app.js"></script>
+    <script type="module" src="./app.js?v=1.1.1"></script>
   </body>
 </html>

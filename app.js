@@ -32,6 +32,13 @@ const UI_STRINGS = {
     backHome: 'Back to Overview',
     reaccept: 'Re-acceptance required',
     material: 'Material update',
+    footerTagline: 'Centralized, versioned policies across Olbyte websites and mobile apps.',
+    footerCoreHeading: 'Core Policies',
+    footerCookiesLabel: 'Cookie Policy',
+    footerAllProducts: 'All Product Terms',
+    footerRateliPrivacy: 'Rateli Privacy',
+    footerRateliTerms: 'Rateli Terms',
+    footerContactHeading: 'Contact & Resources',
     docLabels: {
       'core/terms': 'Terms of Service',
       'core/privacy': 'Privacy Policy',
@@ -73,6 +80,13 @@ const UI_STRINGS = {
     backHome: 'अवलोकन पर लौटें',
     reaccept: 'पुनः सहमति आवश्यक',
     material: 'महत्वपूर्ण बदलाव',
+    footerTagline: 'Olbyte की वेबसाइटों और मोबाइल ऐप्स के लिए केंद्रीकृत और वर्ज़न की गई नीतियाँ।',
+    footerCoreHeading: 'मुख्य नीतियाँ',
+    footerCookiesLabel: 'कुकी नीति',
+    footerAllProducts: 'सभी प्रोडक्ट शर्तें',
+    footerRateliPrivacy: 'Rateli गोपनीयता',
+    footerRateliTerms: 'Rateli शर्तें',
+    footerContactHeading: 'संपर्क और संसाधन',
     docLabels: {
       'core/terms': 'सेवा की शर्तें',
       'core/privacy': 'गोपनीयता नीति',
@@ -114,6 +128,13 @@ const UI_STRINGS = {
     backHome: 'সংক্ষিপ্তসারে ফিরে যান',
     reaccept: 'পুনরায় সম্মতি প্রয়োজন',
     material: 'গুরুত্বপূর্ণ পরিবর্তন',
+    footerTagline: 'Olbyte ওয়েবসাইট ও মোবাইল অ্যাপের জন্য কেন্দ্রীয় ও ভার্সনকৃত নীতিমালা।',
+    footerCoreHeading: 'মূল নীতিমালা',
+    footerCookiesLabel: 'কুকি নীতি',
+    footerAllProducts: 'সকল প্রোডাক্ট শর্তাবলি',
+    footerRateliPrivacy: 'Rateli গোপনীয়তা',
+    footerRateliTerms: 'Rateli শর্তাবলি',
+    footerContactHeading: 'যোগাযোগ ও রিসোর্স',
     docLabels: {
       'core/terms': 'ব্যবহারের শর্তাবলি',
       'core/privacy': 'গোপনীয়তা নীতি',
@@ -431,7 +452,9 @@ function applyStaticStrings() {
   })
   if (manifest?.organization) {
     const org = manifest.organization
-    footerCopy.textContent = `© 2026 ${org.name} · ${org.location} · Udyam ${org.udyamRegistration}`
+    footerCopy.textContent = `© 2026 ${org.name} · ${org.location}`
+    const footerUdyam = document.getElementById('footerUdyam')
+    if (footerUdyam) footerUdyam.textContent = `Udyam: ${org.udyamRegistration}`
   }
 }
 
