@@ -16,7 +16,7 @@
       "url": "https://rateli.olbyte.com"
     }
   },
-  "updatedAt": "2026-12-29T18:00:00Z",
+  "updatedAt": "2026-12-31T20:06:00Z",
   "defaultLocale": "en",
   "supportedLocales": ["en", "hi", "bn"],
   "documents": {
@@ -35,13 +35,13 @@
       }
     },
     "core/privacy": {
-      "version": "1.1.0",
-      "effectiveDate": "2026-12-29",
+      "version": "1.2.0",
+      "effectiveDate": "2026-12-31",
       "scope": "core",
       "appliesTo": ["all"],
-      "materialChange": true,
-      "requiresReaccept": true,
-      "summary": "Aligned with DPDP Act 2023 & DPDP Rules 2025 (Data Fiduciary terminology, itemised data & purposes, processor & cross-border disclosures, 1-year security log retention, breach notice, Data Principal rights including nomination & DPB escalation, 18+ restriction, 30-day grievance response) with full EN/HI/BN parity.",
+      "materialChange": false,
+      "requiresReaccept": false,
+      "summary": "Added retention disclosure stating that approximate sign-in places are kept for at least 1 year to help keep accounts secure and align with DPDP Rule 6(1)(e) (EN/HI/BN parity).",
       "locales": {
         "en": "/core/privacy/en.json",
         "hi": "/core/privacy/hi.json",

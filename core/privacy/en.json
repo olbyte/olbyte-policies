@@ -1,11 +1,11 @@
 {
   "id": "core/privacy",
-  "version": "1.1.0",
-  "effectiveDate": "2026-12-29",
+  "version": "1.2.0",
+  "effectiveDate": "2026-12-31",
   "locale": "en-IN",
   "title": "Olbyte Privacy Policy",
   "subtitle": "How Olbyte™ collects, uses, protects, retains, and deletes personal data across our websites, mobile apps, and services — aligned with India's Digital Personal Data Protection (DPDP) Act, 2023 and DPDP Rules, 2025.",
-  "summaryOfChanges": "Expanded to align with DPDP Act 2023 & DPDP Rules 2025 (Data Fiduciary terminology, itemised data & purposes, processor & cross-border disclosures, 1-year security log retention, breach notice, Data Principal rights including nomination & DPB escalation, 18+ restriction, and 30-day grievance response) and added full EN/HI/BN parity.",
+  "summaryOfChanges": "Added retention disclosure stating that approximate sign-in places are kept for at least 1 year to help keep accounts secure and align with DPDP Rule 6(1)(e) (EN/HI/BN parity).",
   "sections": [
     {
       "id": "fiduciary",
@@ -77,6 +77,7 @@
       "heading": "6. Data retention and erasure",
       "paragraphs": [
         "We erase personal data once the specified purpose is no longer served or when you withdraw consent (DPDP Act Section 8(7)), unless further retention is required by law or to resolve a complaint, dispute, or security investigation. Product addenda list exact retention periods for each product.",
+        "To help keep your account secure and align with DPDP Rule 6(1)(e), we keep approximate sign-in places for at least 1 year.",
         "Where applicable for Seventh Schedule purposes or security monitoring under DPDP Rules 6(1)(e) and 8(3), relevant processing logs, traffic data, and associated personal data are retained for a minimum of one year before erasure, unless another law requires a longer period. Tax and payment records are retained as long as Indian tax laws require."
       ],
       "bullets": []
