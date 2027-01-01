@@ -16,7 +16,7 @@
       "url": "https://rateli.olbyte.com"
     }
   },
-  "updatedAt": "2027-01-01T08:15:00Z",
+  "updatedAt": "2027-01-01T20:55:00Z",
   "defaultLocale": "en",
   "supportedLocales": ["en", "hi", "bn"],
   "documents": {
@@ -35,13 +35,13 @@
       }
     },
     "core/privacy": {
-      "version": "1.4.0",
-      "effectiveDate": "2027-01-01",
+      "version": "1.5.0",
+      "effectiveDate": "2027-01-02",
       "scope": "core",
       "appliesTo": ["all"],
       "materialChange": true,
       "requiresReaccept": false,
-      "summary": "Added what Olbyte Account (our shared sign-in) does: itemised sign-in and security records, the leaked-password check, warnings about unusual sign-ins, recent activity, data download, and account deletion with 30 days to cancel, one more year of retention under DPDP Rule 8(3), and telling the products you used (EN/HI/BN parity).",
+      "summary": "Added the Google Play Integrity check that our Android apps use when you sign in with Olbyte Account inside the app: what is checked, what Google receives, what we keep, and for how long (EN/HI/BN parity).",
       "locales": {
         "en": "/core/privacy/en.json",
         "hi": "/core/privacy/hi.json",
