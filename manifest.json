@@ -16,7 +16,7 @@
       "url": "https://rateli.olbyte.com"
     }
   },
-  "updatedAt": "2026-12-31T20:06:00Z",
+  "updatedAt": "2027-01-01T06:52:00Z",
   "defaultLocale": "en",
   "supportedLocales": ["en", "hi", "bn"],
   "documents": {
@@ -35,13 +35,13 @@
       }
     },
     "core/privacy": {
-      "version": "1.2.0",
-      "effectiveDate": "2026-12-31",
+      "version": "1.3.0",
+      "effectiveDate": "2027-01-01",
       "scope": "core",
       "appliesTo": ["all"],
       "materialChange": false,
       "requiresReaccept": false,
-      "summary": "Added retention disclosure stating that approximate sign-in places are kept for at least 1 year to help keep accounts secure and align with DPDP Rule 6(1)(e) (EN/HI/BN parity).",
+      "summary": "Added disclosures for leaked password checks, recent account activity, self-service data download, and account deletion (including notifying connected Olbyte products) with full EN/HI/BN parity.",
       "locales": {
         "en": "/core/privacy/en.json",
         "hi": "/core/privacy/hi.json",
