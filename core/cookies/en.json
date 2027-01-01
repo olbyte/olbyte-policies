@@ -1,17 +1,18 @@
 {
   "id": "core/cookies",
-  "version": "1.1.0",
-  "effectiveDate": "2026-12-29",
+  "version": "1.2.0",
+  "effectiveDate": "2027-01-01",
   "locale": "en-IN",
   "title": "Olbyte Cookie Policy",
   "subtitle": "How Olbyte websites use cookies and browser storage — and which product sites set no cookies.",
-  "summaryOfChanges": "Clarified scope to exclude zero-cookie product sites such as rateli.olbyte.com, added comparable-ease consent withdrawal note, and restored EN/HI/BN section parity.",
+  "summaryOfChanges": "Added the essential cookies of Olbyte Account (accounts.olbyte.com), our shared sign-in, with their purposes and how long they last (EN/HI/BN parity).",
   "sections": [
     {
       "id": "scope",
       "heading": "1. Where this policy applies",
       "paragraphs": [
-        "This Cookie Policy applies only to Olbyte™ websites that use cookies or browser storage (such as olbyte.com). Product websites that explicitly state they set no cookies and load no third-party scripts (such as rateli.olbyte.com) do not use analytics cookies or tracking scripts."
+        "This Cookie Policy applies only to Olbyte™ websites that use cookies or browser storage (such as olbyte.com). Product websites that explicitly state they set no cookies and load no third-party scripts (such as rateli.olbyte.com) do not use analytics cookies or tracking scripts.",
+        "It also applies to Olbyte Account (accounts.olbyte.com), our shared sign-in, which uses only essential cookies and no analytics cookies, advertising, or third-party scripts."
       ],
       "bullets": []
     },
@@ -23,6 +24,7 @@
       ],
       "bullets": [
         "Essential storage: remembers whether you accepted or rejected optional analytics cookies and your chosen display language.",
+        "Olbyte Account essential cookies (accounts.olbyte.com): they keep you signed in (up to 60 days), remember which step you are at while signing in (up to 1 hour), recognise your browser to show the accounts used on it and notice sign-ins that may not be yours (up to 400 days), remember your chosen language (up to 400 days), and remember whether your device is a computer, tablet, or phone, to name it in your device list, sign-in records, and emails (up to 400 days).",
         "Optional analytics cookies: loaded only after you explicitly click Accept in the cookie banner."
       ]
     },
@@ -38,7 +40,8 @@
       "id": "controls",
       "heading": "4. Managing and withdrawing consent",
       "paragraphs": [
-        "You can change or withdraw your analytics cookie consent at any time with the same ease as giving it by using the Cookie settings link in the website footer or clearing your browser site data. For privacy questions, write to support@olbyte.com or see https://policies.olbyte.com/#/core/privacy."
+        "You can change or withdraw your analytics cookie consent at any time with the same ease as giving it by using the Cookie settings link in the website footer or clearing your browser site data. For privacy questions, write to support@olbyte.com or see https://policies.olbyte.com/#/core/privacy.",
+        "The essential cookies of Olbyte Account are needed to sign you in and keep your account secure, so they are set without asking for optional consent. You can delete them in your browser at any time. You are then signed out of Olbyte Account in that browser and need to sign in again."
       ],
       "bullets": []
     }

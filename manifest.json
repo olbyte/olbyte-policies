@@ -16,7 +16,7 @@
       "url": "https://rateli.olbyte.com"
     }
   },
-  "updatedAt": "2027-01-01T06:52:00Z",
+  "updatedAt": "2027-01-01T07:23:45Z",
   "defaultLocale": "en",
   "supportedLocales": ["en", "hi", "bn"],
   "documents": {
@@ -35,13 +35,13 @@
       }
     },
     "core/privacy": {
-      "version": "1.3.0",
+      "version": "1.4.0",
       "effectiveDate": "2027-01-01",
       "scope": "core",
       "appliesTo": ["all"],
-      "materialChange": false,
+      "materialChange": true,
       "requiresReaccept": false,
-      "summary": "Added disclosures for leaked password checks, recent account activity, self-service data download, and account deletion (including notifying connected Olbyte products) with full EN/HI/BN parity.",
+      "summary": "Added what Olbyte Account (our shared sign-in) does: itemised sign-in and security records, the leaked-password check, warnings about unusual sign-ins, recent activity, data download, and account deletion with 30 days to cancel, one more year of retention under DPDP Rule 8(3), and telling the products you used (EN/HI/BN parity).",
       "locales": {
         "en": "/core/privacy/en.json",
         "hi": "/core/privacy/hi.json",
@@ -49,13 +49,13 @@
       }
     },
     "core/cookies": {
-      "version": "1.1.0",
-      "effectiveDate": "2026-12-29",
+      "version": "1.2.0",
+      "effectiveDate": "2027-01-01",
       "scope": "core",
       "appliesTo": ["all"],
       "materialChange": false,
       "requiresReaccept": false,
-      "summary": "Clarified scope to exclude zero-cookie product sites such as rateli.olbyte.com, added comparable-ease consent withdrawal note, and restored EN/HI/BN parity.",
+      "summary": "Added the essential cookies of Olbyte Account (accounts.olbyte.com), our shared sign-in, with their purposes and how long they last (EN/HI/BN parity).",
       "locales": {
         "en": "/core/cookies/en.json",
         "hi": "/core/cookies/hi.json",

@@ -1,11 +1,11 @@
 {
   "id": "core/privacy",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "effectiveDate": "2027-01-01",
   "locale": "en-IN",
   "title": "Olbyte Privacy Policy",
   "subtitle": "How Olbyte™ collects, uses, protects, retains, and deletes personal data across our websites, mobile apps, and services — aligned with India's Digital Personal Data Protection (DPDP) Act, 2023 and DPDP Rules, 2025.",
-  "summaryOfChanges": "Added disclosures for leaked password checks, recent account activity, self-service data download, and account deletion (including notifying connected Olbyte products) with full EN/HI/BN parity.",
+  "summaryOfChanges": "Added what Olbyte Account (our shared sign-in) does: itemised sign-in and security records, the leaked-password check, warnings about unusual sign-ins, recent activity, data download, and account deletion with 30 days to cancel, one more year of retention under DPDP Rule 8(3), and telling the products you used (EN/HI/BN parity).",
   "sections": [
     {
       "id": "fiduciary",
@@ -25,6 +25,7 @@
       ],
       "bullets": [
         "Account and identity details (name, email address, phone number, language preference, password hash, and date of birth where required for age verification): used to create and secure your account, verify eligibility (18+), and sign you in.",
+        "Olbyte Account sign-in and security records (accounts.olbyte.com, our shared sign-in): your name, email address, and Google account ID if you choose Google sign-in; the public key of each passkey; an encrypted secret for each authenticator app; the browser and type of device you use; an approximate place (the city and a position rounded to about 11 km, not your exact location); sign-in attempts with their time and result; and the Olbyte products you use: used to sign you in, notice and warn you about sign-ins that may not be yours, and show you your recent activity.",
         "Business details (business/individual status, business name, address, country, tax details, logo, and verified phone number): used to configure your workspace and generate documents you request.",
         "User-created business records and documents (records, entries, notes, contacts, and files you add): used solely to store, display, export, and operate the product features you use.",
         "Payment and subscription status (plan, purchases, order/payment status — never full card numbers or UPI PINs): used to activate plans, process renewals, and meet tax/accounting laws.",
@@ -52,6 +53,7 @@
       "heading": "4. Data Processors, sharing, and cross-border transfers",
       "paragraphs": [
         "We share personal data only where necessary to operate the service or comply with law. Every Data Processor engaged by Olbyte works under a valid written contract requiring reasonable security safeguards and restricting use of data to Olbyte's instructions (DPDP Act Section 8(2) and Rule 6(1)(f)).",
+        "To protect you from leaked passwords, Olbyte Account checks your password against Have I Been Pwned, a public list of leaked passwords, when you choose it and when you type it to sign in or confirm a change. Our servers send only the first 5 characters of a one-way code (SHA-1 hash) made from the password. Your password, the full code, your name, email address, and IP address are never sent to that service. If a password you use has leaked, we tell you by email and in your account.",
         "Some service providers may process or store data outside India. Any cross-border transfer complies with applicable Indian law, including any restrictions or orders issued by the Central Government under Section 16 of the DPDP Act and Rule 15 of the DPDP Rules, 2025.",
         "If Olbyte or one of its products is acquired or transferred, the successor must honour this Privacy Policy and we will notify affected users before their personal data moves under the successor's control."
       ],
@@ -81,6 +83,8 @@
         "We erase personal data once the specified purpose is no longer served or when you withdraw consent (DPDP Act Section 8(7)), unless further retention is required by law or to resolve a complaint, dispute, or security investigation. Product addenda list exact retention periods for each product.",
         "When you delete your account, we erase your account and personal data across Olbyte and tell the Olbyte products you use so they can delete or erase your associated data in line with their product privacy addenda. Certain records may still be kept where required by law — such as tax and payment records or security and audit logs (including approximate sign-in places) retained for at least 1 year under DPDP Rules 6(1)(e) and 8(3).",
         "To help keep your account secure and align with DPDP Rule 6(1)(e), we keep approximate sign-in places for at least 1 year.",
+        "You can delete your Olbyte Account yourself under Personal info > Delete your account. We then sign you out everywhere and keep the account for 30 days; signing in during that time cancels the deletion. After 30 days we delete the account and tell each Olbyte product you used with it, sending only your account ID, so that the product can also delete your data. Save what you need from each product first.",
+        "In line with DPDP Rule 8(3), after an Olbyte Account is deleted we keep your name, email address, date of birth, account dates, and your sign-in and deletion records for up to one more year, and then delete them too.",
         "Where applicable for Seventh Schedule purposes or security monitoring under DPDP Rules 6(1)(e) and 8(3), relevant processing logs, traffic data, and associated personal data are retained for a minimum of one year before erasure, unless another law requires a longer period. Tax and payment records are retained as long as Indian tax laws require."
       ],
       "bullets": []
@@ -93,8 +97,8 @@
         "To protect your account, we may ask you to verify your identity using reasonable identifiers (such as your registered email address, name, or workspace/business name) before fulfilling a request."
       ],
       "bullets": [
-        "Right to access and data download (Section 11): download a copy of your account and personal data directly from your account settings where available, or email support@olbyte.com to request a summary of your personal data being processed, the processing activities, and the identities of Data Fiduciaries and Data Processors with whom it has been shared, along with a description of the data shared.",
-        "Right to correction, completion, updating, and erasure (Section 12): update details or delete your account directly in account settings where available, or email support@olbyte.com to correct, complete, update, export, or permanently delete your personal data. When you delete your account, we tell the Olbyte products you use so they can erase your associated data, except where retention is required by law or for security logs.",
+        "Right to access and data download (Section 11): download a copy of your account and personal data directly from your account settings where available, or email support@olbyte.com to request a summary of your personal data being processed, the processing activities, and the identities of Data Fiduciaries and Data Processors with whom it has been shared, along with a description of the data shared. In Olbyte Account you can see your recent sign-ins and download a file with the data it keeps about you at any time (Personal info > Download your data).",
+        "Right to correction, completion, updating, and erasure (Section 12): update details or delete your account directly in account settings where available, or email support@olbyte.com to correct, complete, update, export, or permanently delete your personal data. When you delete your account, we tell the Olbyte products you use so they can erase your associated data, except where retention is required by law or for security logs. You can delete your Olbyte Account yourself, as described in Section 6.",
         "Right to withdraw consent (Section 6(4)): revoke optional cookie, notification, permission, or feature consent at any time using the same channel or by writing to support@olbyte.com.",
         "Right to nominate (Section 14): nominate one or more individuals to exercise your rights in the event of death or incapacity by emailing support@olbyte.com with your registered account identifier and the nominee's details.",
         "Data Principal duties (Section 15): when exercising your rights or using our services, provide authentic and verifiable information, do not impersonate another person, do not suppress material information, do not submit false or frivolous grievances, and comply with applicable Indian law."
