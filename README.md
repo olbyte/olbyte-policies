@@ -26,6 +26,8 @@ Both the human-readable website (`https://policies.olbyte.com/`) and the machine
 3. Compare each document's `version` against the user's cached/accepted version.
 4. Only download the updated locale JSON if the version changed.
 
+To open a policy page instead, link to `https://policies.olbyte.com/?lang=hi#/products/rateli/privacy`. With `?lang=hi&view=app` the page comes without the site's header, menu, and footer, for a phone app's in-app browser.
+
 ## Updating a Policy
 
 1. Edit the document JSON files across `en`, `hi`, and `bn`.

@@ -16,7 +16,7 @@
       "url": "https://rateli.olbyte.com"
     }
   },
-  "updatedAt": "2027-01-01T07:23:45Z",
+  "updatedAt": "2027-01-01T08:15:00Z",
   "defaultLocale": "en",
   "supportedLocales": ["en", "hi", "bn"],
   "documents": {
@@ -63,13 +63,13 @@
       }
     },
     "products/rateli/terms": {
-      "version": "1.1.0",
-      "effectiveDate": "2026-12-29",
+      "version": "1.2.0",
+      "effectiveDate": "2027-01-01",
       "scope": "product",
       "appliesTo": ["rateli"],
       "materialChange": true,
       "requiresReaccept": true,
-      "summary": "Backported live rateli.olbyte.com terms (India/18+ eligibility, app store/website billing, price changes, failed payment grace, refunds, view-only expiry with 30/7/1-day reminders, 5-year quotation history, link expiry, AI credit terms) with full EN/HI/BN parity.",
+      "summary": "Removed what Olbyte's core Terms already cover (age, account sharing, and the right to use customer details). Corrected how long a won or accepted quotation link stays open, and added what happens when the Owner closes the business.",
       "locales": {
         "en": "/products/rateli/terms/en.json",
         "hi": "/products/rateli/terms/hi.json",
@@ -77,13 +77,13 @@
       }
     },
     "products/rateli/privacy": {
-      "version": "1.1.0",
-      "effectiveDate": "2026-12-29",
+      "version": "1.2.0",
+      "effectiveDate": "2027-01-01",
       "scope": "product",
       "appliesTo": ["rateli"],
       "materialChange": true,
       "requiresReaccept": true,
-      "summary": "Backported all live rateli.olbyte.com privacy disclosures (itemised Rateli data & Google API Limited Use, customer data & shared link details, AI non-training & file deletion, exact retention schedule updated to 1-year security logs per DPDP Rule 6(1)(e), support consent legal exception, delete-account nuances, zero-cookie site) with full EN/HI/BN parity.",
+      "summary": "Removed what Olbyte's core Privacy Policy already covers (account, business profile, device, payment, and security records). Corrected the location details (area visits and Places I've been), how long a won or accepted quotation link stays open, and earlier versions on the link. Added the map service and app problem reports.",
       "locales": {
         "en": "/products/rateli/privacy/en.json",
         "hi": "/products/rateli/privacy/hi.json",

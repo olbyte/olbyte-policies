@@ -1377,3 +1377,16 @@ a:hover {
     break-inside: avoid;
   }
 }
+
+/* `?view=app`: the policy alone, as a phone app shows it. */
+.app-view .site-header,
+.app-view .sidebar,
+.app-view .footer,
+.app-view .breadcrumb,
+.app-view .doc-actions {
+  display: none;
+}
+
+.app-view .layout {
+  grid-template-columns: minmax(0, 1fr);
+}
