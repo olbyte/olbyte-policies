@@ -1,12 +1,12 @@
 {
   "id": "products/rateli/privacy",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "effectiveDate": "2027-01-01",
   "locale": "en-IN",
   "title": "Rateli Privacy Addendum",
   "subtitle": "Product-specific privacy details for the Rateli app and rateli.olbyte.com alongside Olbyte's core Privacy Policy.",
   "parentDocument": "core/privacy",
-  "summaryOfChanges": "Removed what Olbyte's core Privacy Policy already covers (account, business profile, device, payment, and security records). Corrected the location details (area visits and Places I've been), how long a won or accepted quotation link stays open, and earlier versions on the link. Added the map service and app problem reports.",
+  "summaryOfChanges": "Removed the outdated step of emailing support to delete your sign-in record: you now delete your Olbyte Account yourself. Added what that does to your Rateli business or team, and the app's new menu name, Close Rateli.",
   "sections": [
     {
       "id": "rateli-data-collected",
@@ -63,7 +63,7 @@
         "Export files: deleted after 7 days.",
         "Places I've been: deleted after 90 days, or sooner when you delete it.",
         "Closed business or expired plan: deleted 90 days after closing/expiry; encrypted backup copies expire within approximately 90 days thereafter.",
-        "Personal sign-in record (name, email, date of birth, sign-in history): kept until you request deletion — closing the business alone does not delete it, so email support@olbyte.com.",
+        "Your name, email, and date of birth in Rateli: kept while you have an Olbyte Account — closing the business alone does not delete them. We remove them from Rateli when your Olbyte Account is deleted.",
         "A brief record that a business was closed or deleted (its name and the date) is kept."
       ]
     },
@@ -81,7 +81,8 @@
       "heading": "6. Export, account deletion, and security details",
       "paragraphs": [
         "The Owner can export data from Settings > Export & import > Export all data (quotations older than your plan's history are excluded from the self-serve file and may be requested via support@olbyte.com). You can turn off Places I've been in the app at any time.",
-        "The Owner can close the business from Settings > Delete account (confirmed via a 6-digit emailed code), which signs out the team and preserves data for 90 days in case you restore it. To delete your personal sign-in record or request deletion without app access, email support@olbyte.com from your sign-in email. Quotations and leads created by a departing team member remain with the business.",
+        "The Owner can close the business from Settings > Close Rateli (confirmed via a 6-digit emailed code), which signs out the team and preserves data for 90 days in case you restore it. To delete your personal sign-in, delete your Olbyte Account at https://accounts.olbyte.com/account/delete, as described in Olbyte's core Privacy Policy; you do not need the app. If you cannot sign in, email support@olbyte.com from your sign-in email.",
+        "When an Owner's Olbyte Account is deleted, the business closes then, its data is deleted 90 days later, and it cannot be restored. When a team member's Olbyte Account is deleted, they leave the team. Quotations and leads created by a departing team member remain with the business.",
         "Full deletion steps are published at https://rateli.olbyte.com/en/delete-account and Rateli security practices at https://rateli.olbyte.com/en/security."
       ],
       "bullets": []

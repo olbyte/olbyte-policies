@@ -77,13 +77,13 @@
       }
     },
     "products/rateli/privacy": {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "effectiveDate": "2027-01-01",
       "scope": "product",
       "appliesTo": ["rateli"],
       "materialChange": true,
       "requiresReaccept": true,
-      "summary": "Removed what Olbyte's core Privacy Policy already covers (account, business profile, device, payment, and security records). Corrected the location details (area visits and Places I've been), how long a won or accepted quotation link stays open, and earlier versions on the link. Added the map service and app problem reports.",
+      "summary": "Removed the outdated step of emailing support to delete your sign-in record: you now delete your Olbyte Account yourself. Added what that does to your Rateli business or team, and the app's new menu name, Close Rateli.",
       "locales": {
         "en": "/products/rateli/privacy/en.json",
         "hi": "/products/rateli/privacy/hi.json",
