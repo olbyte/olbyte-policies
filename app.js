@@ -276,7 +276,7 @@ const VISUAL_CONTENT = {
         { value: '7 days', label: 'Export files', note: 'Auto-deleted after download window' },
         { value: '30 days', label: 'AI chats', note: 'From last edit in Assistant' },
         { value: '90 days', label: 'Closed business', note: '+ ~90 days encrypted backup expiry' },
-        { value: '≥ 12 mo', label: 'Security logs', note: 'DPDP Rule 6(1)(e) minimum', accent: true },
+        { value: '90 days', label: 'Places I’ve been', note: 'Or sooner when you delete it', accent: true },
         { value: '5 years', label: 'Quotations', note: 'Auto-deleted after creation' },
       ],
     },
@@ -286,7 +286,7 @@ const VISUAL_CONTENT = {
         { value: '7 दिन', label: 'एक्सपोर्ट फ़ाइलें', note: 'डाउनलोड अवधि के बाद हटती हैं' },
         { value: '30 दिन', label: 'AI चैट', note: 'अंतिम बदलाव से' },
         { value: '90 दिन', label: 'बंद व्यवसाय', note: '+ ~90 दिन बैकअप समाप्ति' },
-        { value: '≥ 12 माह', label: 'सुरक्षा लॉग', note: 'DPDP नियम 6(1)(e) न्यूनतम', accent: true },
+        { value: '90 दिन', label: 'मैं कहाँ-कहाँ गया', note: 'या आपके मिटाने पर पहले', accent: true },
         { value: '5 वर्ष', label: 'कोटेशन', note: 'बनने के बाद स्वतः हटाए जाते हैं' },
       ],
     },
@@ -296,7 +296,7 @@ const VISUAL_CONTENT = {
         { value: '৭ দিন', label: 'এক্সপোর্ট ফাইল', note: 'ডাউনলোডের পরে স্বয়ংক্রিয়ভাবে মোছে' },
         { value: '৩০ দিন', label: 'AI চ্যাট', note: 'শেষ পরিবর্তনের পর থেকে' },
         { value: '৯০ দিন', label: 'বন্ধ ব্যবসা', note: '+ ~৯০ দিন ব্যাকআপ মেয়াদ শেষ' },
-        { value: '≥ ১২ মাস', label: 'নিরাপত্তা লগ', note: 'DPDP বিধি ৬(১)(e) ন্যূনতম', accent: true },
+        { value: '৯০ দিন', label: 'আমি যেখানে গেছি', note: 'বা আপনি মুছলে তার আগেই', accent: true },
         { value: '৫ বছর', label: 'কোটেশন', note: 'তৈরির পর স্বয়ংক্রিয়ভাবে মোছে' },
       ],
     },
@@ -338,6 +338,9 @@ const docCache = new Map()
 
 let manifest = null
 let currentLang = detectInitialLang()
+
+// `?view=app`: a product's phone app shows a policy as its own screen, without the site around it.
+if (new URLSearchParams(window.location.search).get('view') === 'app') document.body.classList.add('app-view')
 
 const viewRoot = document.getElementById('viewRoot')
 const sidebarGroups = document.getElementById('sidebarGroups')

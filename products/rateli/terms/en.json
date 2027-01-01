@@ -1,18 +1,19 @@
 {
   "id": "products/rateli/terms",
-  "version": "1.1.0",
-  "effectiveDate": "2026-12-29",
+  "version": "1.2.0",
+  "effectiveDate": "2027-01-01",
   "locale": "en-IN",
   "title": "Rateli Additional Terms",
   "subtitle": "Service-specific terms for Rateli that apply alongside Olbyte's core Terms of Service.",
   "parentDocument": "core/terms",
-  "summaryOfChanges": "Backported live rateli.olbyte.com terms (India/18+ eligibility, app store/website billing, price changes, failed payment grace, refunds, view-only expiry with 30/7/1-day reminders, 5-year quotation history, link expiry, AI credit terms) and restored EN/HI/BN parity.",
+  "summaryOfChanges": "Removed what Olbyte's core Terms already cover (age, account sharing, and the right to use customer details). Corrected how long a won or accepted quotation link stays open, and added what happens when the Owner closes the business.",
   "sections": [
     {
       "id": "eligibility-and-india",
-      "heading": "1. Availability and team accounts",
+      "heading": "1. Availability",
       "paragraphs": [
-        "Rateli is currently offered in India only. You must be 18 years or older to create an account, and each team member must use their own account via an invite link rather than sharing credentials."
+        "Rateli is currently offered in India only.",
+        "If the Hindi or Bengali text differs from the English text, the English text applies."
       ],
       "bullets": []
     },
@@ -33,10 +34,11 @@
     },
     {
       "id": "after-plan-ends",
-      "heading": "3. When a trial or plan ends",
+      "heading": "3. When a trial or plan ends, or the business closes",
       "paragraphs": [
         "If your trial or subscription ends and is not renewed, the business becomes view only: you and your team can still view and share existing items, and the Owner can export data, but nothing new can be created or edited.",
-        "Your business data is kept for 90 days before scheduled deletion, with reminders sent to the Owner 30, 7, and 1 day before deletion. Subscribe before then to continue where you left off."
+        "Your business data is kept for 90 days before scheduled deletion, with reminders sent to the Owner 30, 7, and 1 day before deletion. Subscribe before then to continue where you left off.",
+        "If the Owner closes the business, the plan stops, nothing is refunded for the current period, and the data is deleted 90 days later. Until then the Owner can sign in to bring it back."
       ],
       "bullets": []
     },
@@ -45,7 +47,8 @@
       "heading": "4. Quotations, tax accuracy, and shared links",
       "paragraphs": [
         "Rateli calculates prices and taxes (CGST, SGST, IGST) from what you enter and formats quotations, but it does not provide tax, legal, or accounting advice and is not accounting or billing software. Always review prices, HSN codes, tax rates, and terms before sharing a quotation.",
-        "Quotations remain accessible in the app for your plan's quotation history and are automatically deleted 5 years after creation (export anything needed longer; older quotations beyond plan history may be requested from support@olbyte.com before deletion). Anyone with a quotation link can open it until the day after its Valid until date, so send links only to intended recipients. Add customer details only when you have the lawful right to use them."
+        "Quotations remain accessible in the app for your plan's quotation history and are automatically deleted 5 years after creation (export anything needed longer; older quotations beyond plan history may be requested from support@olbyte.com before deletion).",
+        "Anyone with a quotation link can open it until the day after its Valid until date, or for your plan's quotation history once the quotation is accepted or marked Won, so send links only to intended recipients."
       ],
       "bullets": []
     },
